@@ -7,7 +7,7 @@ public class InscripcionIndividual {
 	private DisciplinaIndividual disciplina;
 	private NivelJugador nivel;
 	
-	public InscripcionIndividual( DisciplinaIndividual disciplina, NivelJugador nivel) {
+	public InscripcionIndividual(DisciplinaIndividual disciplina, NivelJugador nivel) {
 		this.disciplina = disciplina;
 		this.nivel = nivel;
 	}
