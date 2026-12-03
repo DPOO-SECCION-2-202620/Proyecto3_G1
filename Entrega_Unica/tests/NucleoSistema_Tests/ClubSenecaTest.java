@@ -375,7 +375,8 @@ public class ClubSenecaTest
 
         assertNull(club.iniciarSesion("ana", "1234"), "El socio dado de baja no debe poder iniciar sesión.");
         assertNotNull(club.iniciarSesion("pgil", "5678"), "Los demás socios deben conservarse.");
-        assertEquals(1, jsonDelClub().getJSONArray("usuarios").length(), "El club debe quedar con un solo usuario.");
+        assertEquals(2, jsonDelClub().getJSONArray("usuarios").length(), "El socio dado de baja se conserva para el historial.");
+        assertFalse(ana.estaActivo(), "El socio dado de baja debe quedar inactivo.");
     }
 
     @Test
@@ -424,10 +425,47 @@ public class ClubSenecaTest
         club.inscribirEnTorneo(torneo, sencillos(pedro));
         club.iniciarTorneo(torneo);
 
-        assertFalse(club.darDeBajaSocio(ana), "Un socio que juega un torneo en curso no puede darse de baja.");
+        assertTrue(club.darDeBajaSocio(ana), "Un socio que juega un torneo en curso también puede darse de baja.");
 
-        assertNotNull(club.iniciarSesion("ana", "1234"), "El socio debe seguir en el club.");
-        assertNotNull(torneo.buscarInscripcion(ana), "El socio debe seguir inscrito en el torneo.");
+        assertNull(club.iniciarSesion("ana", "1234"), "El socio dado de baja no debe poder iniciar sesión.");
+        assertNotNull(torneo.buscarInscripcion(ana), "El socio debe seguir en el historial del torneo.");
+    }
+
+    @Test
+    void testDarDeBajaSocioConTorneoFinalizado() throws Exception
+    {
+        club.registrarDisciplina(tenis);
+        inscribirEnTenis(ana, pedro);
+        TorneoIndividual torneo = crearTorneoAbierto("Abierto de Tenis", 8, false);
+        club.agregarTorneo(torneo);
+        club.inscribirEnTorneo(torneo, sencillos(ana));
+        club.inscribirEnTorneo(torneo, sencillos(pedro));
+        club.iniciarTorneo(torneo);
+        Encuentro encuentro = torneo.getEncuentrosDeRonda(torneo.getRondaActual()).get(0);
+        club.registrarGanadorTorneo(torneo, encuentro, encuentro.getParticipanteA());
+
+        assertTrue(club.darDeBajaSocio(ana), "Un socio con torneos finalizados debe poder darse de baja.");
+
+        ClubSeneca otroClub = new ClubSeneca("Otro Club");
+        otroClub.setPersistencia(persistencia);
+        assertDoesNotThrow(() -> otroClub.cargarDatos(), "El historial del torneo debe poder cargarse.");
+        assertNull(otroClub.iniciarSesion("ana", "1234"), "Después de cargar, el socio dado de baja sigue sin poder iniciar sesión.");
+        assertEquals(EstadoTorneo.FINALIZADO, otroClub.getTorneos().get(0).getEstado(), "El torneo debe conservarse finalizado.");
+    }
+
+    @Test
+    void testSocioDadoDeBajaNoPuedeInscribirse() throws Exception
+    {
+        Equipo equipo = club.crearEquipo("Los Cerros FC", 12, futbol, Categoria.MAYORES);
+        inscribirEnTenis(pedro);
+        TorneoIndividual torneo = crearTorneoAbierto("Abierto de Tenis", 8, false);
+        club.darDeBajaSocio(ana);
+
+        assertThrows(ReglaNegocioException.class, () -> club.inscribirJugador(ana, equipo, "Delantero", 9), "Un socio dado de baja no puede entrar a un equipo.");
+        assertThrows(ReglaNegocioException.class, () -> club.inscribirEnTorneo(torneo, sencillos(ana)), "Un socio dado de baja no puede inscribirse en un torneo.");
+        assertNull(club.inscribirEnDisciplina(ana, tenis, NivelJugador.INTERMEDIO), "Un socio dado de baja no puede inscribirse en una disciplina.");
+        assertNull(club.reservar(ana, tenis, canchaTenis1, fecha, LocalTime.of(10, 0), LocalTime.of(11, 0), 2, Modalidad.SENCILLOS), "Un socio dado de baja no puede reservar.");
+        assertNull(club.buscarJugadorTorneo("ana"), "Un socio dado de baja no puede ser compañero de dobles.");
     }
 
     @Test

@@ -26,6 +26,7 @@ private LocalDateTime horaUltimaBebidaCaliente;
 private List<InscripcionEquipo> inscripcionesEquipos;
 private List<InscripcionIndividual> inscripcionesIndividuales;
 private List<BonoDescuento> bonos;
+private boolean activo;
 
 
 public Socio(int edad, String nombre, String login, String password) {
@@ -36,6 +37,15 @@ public Socio(int edad, String nombre, String login, String password) {
 	this.inscripcionesEquipos = new ArrayList<>();
 	this.inscripcionesIndividuales = new ArrayList<>();
 	this.bonos = new ArrayList<>();
+	this.activo = true;
+}
+
+public boolean estaActivo() {
+	return activo;
+}
+
+public void darDeBaja() {
+	this.activo = false;
 }
 
 public boolean tieneEquipoEn(DeporteConjunto deporte) {
@@ -142,6 +152,7 @@ public JSONObject toJSON() {
 	json.put("tipo", "Socio");
 	json.put("edad", edad);
 	json.put("puntosFidelidad", puntosFidelidad);
+	json.put("activo", activo);
 	if (horaUltimaBebidaCaliente != null) {     
 		json.put("horaUltimaBebidaCaliente", horaUltimaBebidaCaliente.toString());
 	}
@@ -172,6 +183,7 @@ public static Socio fromJSON(JSONObject usuarioJson, Map<String, DisciplinaIndiv
 
 protected void restaurarEstadoSocio(JSONObject json, Map<String, DisciplinaIndividual> mapaDisciplinas) {
 	this.puntosFidelidad = json.getInt("puntosFidelidad");
+	this.activo = json.optBoolean("activo", true);
 
 	if (json.has("horaUltimaBebidaCaliente")) {
 		this.horaUltimaBebidaCaliente = LocalDateTime.parse(json.getString("horaUltimaBebidaCaliente"));

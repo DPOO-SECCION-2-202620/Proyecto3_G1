@@ -139,6 +139,9 @@ public class ClubSeneca {
 	
 	public void inscribirJugador(Socio socio, Equipo equipo, String posicion, int numeroCamiseta)
 			throws ReglaNegocioException {
+		if (socio != null && !socio.estaActivo()) {
+			throw new ReglaNegocioException(socio.getNombre() + " está dado de baja en el club");
+		}
 		equipo.agregarJugador(socio, posicion, numeroCamiseta);
 		guardarDatos();
 	}
@@ -230,6 +233,9 @@ public class ClubSeneca {
 		if (socio == null || disciplina == null || instalacion == null) {
 			return null;
 		}
+		if (!socio.estaActivo()) {
+			return null;
+		}
 		if (!horaInicio.isBefore(horaFinal)) {
 			return null;
 		}
@@ -260,6 +266,11 @@ public class ClubSeneca {
 		if (disciplina == null || instalacion == null || jugadores == null
 				|| (jugadores.size() != 2 && jugadores.size() != 4)) {
 			return null;
+		}
+		for (Socio jugador : jugadores) {
+			if (!jugador.estaActivo()) {
+				return null;
+			}
 		}
 		PartidoPractica partidoPractica = new PartidoPractica(fecha, disciplina, jugadores, instalacion);
 		if (!partidoPractica.validarNiveles()) {
@@ -535,7 +546,11 @@ public class ClubSeneca {
 	}
 	
 	public Usuario iniciarSesion(String login, String password) {
-		return autenticador.autenticar(login, usuarios, password);
+		Usuario usuario = autenticador.autenticar(login, usuarios, password);
+		if (usuario instanceof Socio && !((Socio) usuario).estaActivo()) {
+			return null;
+		}
+		return usuario;
 	}
 	
 	public Equipo crearEquipo(String nombre, int cupoMaximo, DeporteConjunto deporte, Categoria categoria) {
@@ -576,16 +591,11 @@ public class ClubSeneca {
 	}
 	
 	public boolean darDeBajaSocio(Socio socio) {
-	    if (socio == null || !usuarios.contains(socio)) {
+	    if (socio == null || !usuarios.contains(socio) || !socio.estaActivo()) {
 	        return false;
 	    }
 	    for (Torneo torneo : torneos) {
-	        if (torneo.getEstado() != EstadoTorneo.INSCRIPCIONES_ABIERTAS && torneo.buscarInscripcion(socio) != null) {
-	            return false;
-	        }
-	    }
-	    for (Torneo torneo : torneos) {
-	        if (torneo.buscarInscripcion(socio) != null) {
+	        if (torneo.getEstado() == EstadoTorneo.INSCRIPCIONES_ABIERTAS && torneo.buscarInscripcion(socio) != null) {
 	            try {
 	                torneo.retirar(socio);
 	            } catch (ReglaNegocioException excepcion) {
@@ -593,7 +603,7 @@ public class ClubSeneca {
 	            }
 	        }
 	    }
-	    usuarios.remove(socio);
+	    socio.darDeBaja();
 	    rankings.removeIf(ranking -> ranking.getJugador().equals(socio));
 	    for (Equipo equipo : equipos) {
 	        equipo.getInscripciones().removeIf(inscripcion -> inscripcion.getJugador() == socio);
@@ -694,7 +704,7 @@ public class ClubSeneca {
 	}
 	
 	public InscripcionIndividual inscribirEnDisciplina(Socio socio, DisciplinaIndividual disciplina, NivelJugador nivel) {
-		if (socio == null || disciplina == null) {
+		if (socio == null || disciplina == null || !socio.estaActivo()) {
 			return null;
 		}
 		for (InscripcionIndividual existente : socio.getInscripcionesIndividuales()) {
@@ -757,6 +767,11 @@ public class ClubSeneca {
 	}
 
 	public void inscribirEnTorneo(Torneo torneo, InscripcionTorneo inscripcion) throws ReglaNegocioException {
+		for (JugadorTorneo jugador : inscripcion.getJugadores()) {
+			if (jugador instanceof Socio && !((Socio) jugador).estaActivo()) {
+				throw new ReglaNegocioException(jugador.getNombre() + " está dado de baja en el club");
+			}
+		}
 		boolean elegible = esElegiblePreferencial(torneo, inscripcion);
 		torneo.inscribir(inscripcion, LocalDate.now(), elegible);
 		guardarDatos();
@@ -835,6 +850,9 @@ public class ClubSeneca {
 	public JugadorTorneo buscarJugadorTorneo(String login) {
 		for (Usuario usuario : usuarios) {
 			if (usuario instanceof JugadorTorneo && usuario.getLogin().equals(login)) {
+				if (usuario instanceof Socio && !((Socio) usuario).estaActivo()) {
+					return null;
+				}
 				return (JugadorTorneo) usuario;
 			}
 		}
@@ -890,7 +908,7 @@ public class ClubSeneca {
 
 	public Socio buscarSocio(String login) {
 		for (Usuario usuario : usuarios) {
-			if (usuario instanceof Socio && usuario.getLogin().equals(login)) {
+			if (usuario instanceof Socio && usuario.getLogin().equals(login) && ((Socio) usuario).estaActivo()) {
 				return (Socio) usuario;
 			}
 		}
