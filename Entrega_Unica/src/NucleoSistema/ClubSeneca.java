@@ -236,6 +236,9 @@ public class ClubSeneca {
 		if (!instalacion.admiteModalidad(modalidad, numeroJugadores)) {
 			return null;
 		}
+		if (!instalacion.puedeUsar(socio, LocalDateTime.of(fecha, horaInicio))) {
+			return null;
+		}
 		for (Reserva reservaExistente : historial.getReservas()) {
 			if (reservaExistente.getInstalacion().equals(instalacion)
 					&& reservaExistente.seSolapaCon(fecha, horaInicio, horaFinal)) {
@@ -575,6 +578,20 @@ public class ClubSeneca {
 	public boolean darDeBajaSocio(Socio socio) {
 	    if (socio == null || !usuarios.contains(socio)) {
 	        return false;
+	    }
+	    for (Torneo torneo : torneos) {
+	        if (torneo.getEstado() != EstadoTorneo.INSCRIPCIONES_ABIERTAS && torneo.buscarInscripcion(socio) != null) {
+	            return false;
+	        }
+	    }
+	    for (Torneo torneo : torneos) {
+	        if (torneo.buscarInscripcion(socio) != null) {
+	            try {
+	                torneo.retirar(socio);
+	            } catch (ReglaNegocioException excepcion) {
+	                return false;
+	            }
+	        }
 	    }
 	    usuarios.remove(socio);
 	    rankings.removeIf(ranking -> ranking.getJugador().equals(socio));

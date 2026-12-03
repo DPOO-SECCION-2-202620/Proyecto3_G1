@@ -196,7 +196,8 @@ public class AdministradorTest
     {
         administrador.reabastecerTienda(new Articulo("Pelotas", "Pelotas", 10000, 5), 4);
 
-        assertEquals(4, club.toJSON().getJSONObject("tienda").getJSONArray("articulos").length(), "La tienda debe reflejar el reabastecimiento.");
+        assertEquals(1, club.toJSON().getJSONObject("tienda").getJSONArray("articulos").length(), "El artículo debe quedar una sola vez en la tienda.");
+        assertEquals(9, club.toJSON().getJSONObject("tienda").getJSONArray("articulos").getJSONObject(0).getInt("cantidad"), "La tienda debe reflejar el reabastecimiento.");
     }
 
     @Test

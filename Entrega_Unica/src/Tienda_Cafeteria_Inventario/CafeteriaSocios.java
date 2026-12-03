@@ -48,7 +48,17 @@ public class CafeteriaSocios {
 	}
 	
 	public void reabastecer(Producto producto, int cantidad) {
-		for (int i = 0; i < cantidad; i++) {
+		if (producto == null || cantidad <= 0) {
+			return;
+		}
+		for (Producto existente : getProductos()) {
+			if (existente.getNombre().equals(producto.getNombre())) {
+				existente.agregarCantidad(cantidad);
+				return;
+			}
+		}
+		if (producto instanceof Bebida || producto instanceof Snack) {
+			producto.agregarCantidad(cantidad);
 			agregarProducto(producto);
 		}
 	}

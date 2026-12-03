@@ -123,7 +123,28 @@ public class CafeteriaSociosTest
     {
         cafeteria.reabastecer(galletas, 4);
 
-        assertEquals(4, cafeteria.toJSON().getJSONArray("snacks").length(), "El reabastecimiento debe agregar el producto tantas veces como la cantidad.");
+        assertEquals(1, cafeteria.toJSON().getJSONArray("snacks").length(), "El producto debe quedar una sola vez en la cafetería.");
+        assertEquals(19, galletas.getCantidad(), "El reabastecimiento debe aumentar la cantidad del producto.");
+    }
+
+    @Test
+    void testReabastecerProductoExistente()
+    {
+        cafeteria.reabastecer(galletas, 4);
+        cafeteria.reabastecer(galletas, 1);
+
+        assertEquals(1, cafeteria.toJSON().getJSONArray("snacks").length(), "El producto no debe repetirse.");
+        assertEquals(20, galletas.getCantidad(), "El reabastecimiento debe sumar la cantidad al producto que ya estaba.");
+    }
+
+    @Test
+    void testReabastecerCantidadInvalida()
+    {
+        cafeteria.reabastecer(galletas, 0);
+        cafeteria.reabastecer(galletas, -3);
+
+        assertEquals(0, cafeteria.toJSON().getJSONArray("snacks").length(), "Una cantidad inválida no debe agregar productos.");
+        assertEquals(15, galletas.getCantidad(), "Una cantidad inválida no debe cambiar la cantidad.");
     }
 
     @Test

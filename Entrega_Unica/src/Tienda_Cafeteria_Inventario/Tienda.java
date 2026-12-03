@@ -30,9 +30,17 @@ public class Tienda {
 	}
 	
 	public void reabastecer(Articulo articulo, int cantidad) {
-		for (int i = 0; i < cantidad; i++) {
-			agregarArticulo(articulo);
+		if (articulo == null || cantidad <= 0) {
+			return;
 		}
+		for (Articulo existente : articulos) {
+			if (existente.getNombre().equals(articulo.getNombre())) {
+				existente.agregarCantidad(cantidad);
+				return;
+			}
+		}
+		articulo.agregarCantidad(cantidad);
+		agregarArticulo(articulo);
 	}
 	
 	public Venta vender(Socio comprador, List<LineaVenta> lineas, Instalacion instalacionActual, CodigoDescuento codigoDescuento, int puntosARedimir, double propina) {

@@ -68,7 +68,18 @@ public class TiendaTest
     {
         tienda.reabastecer(raqueta, 3);
 
-        assertEquals(3, tienda.toJSON().getJSONArray("articulos").length(), "El reabastecimiento debe agregar el artículo tantas veces como la cantidad.");
+        assertEquals(1, tienda.toJSON().getJSONArray("articulos").length(), "El artículo debe quedar una sola vez en la tienda.");
+        assertEquals(13, raqueta.getCantidad(), "El reabastecimiento debe aumentar la cantidad del artículo.");
+    }
+
+    @Test
+    void testReabastecerArticuloExistente()
+    {
+        tienda.reabastecer(raqueta, 3);
+        tienda.reabastecer(new Articulo("Raqueta", "Raquetas", 100000, 0), 2);
+
+        assertEquals(1, tienda.toJSON().getJSONArray("articulos").length(), "Un artículo con el mismo nombre no debe repetirse.");
+        assertEquals(15, raqueta.getCantidad(), "El reabastecimiento debe sumar la cantidad al artículo que ya estaba.");
     }
 
     @Test

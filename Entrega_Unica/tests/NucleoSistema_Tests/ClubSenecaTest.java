@@ -1,5 +1,6 @@
 package NucleoSistema_Tests;
 
+import static org.junit.jupiter.api.Assertions.assertDoesNotThrow;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
@@ -15,6 +16,7 @@ import java.io.UncheckedIOException;
 import java.lang.reflect.Field;
 import java.nio.file.Files;
 import java.time.LocalDate;
+import java.time.LocalDateTime;
 import java.time.LocalTime;
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
@@ -390,6 +392,42 @@ public class ClubSenecaTest
         assertNotNull(club.getRanking(tenis, pedro), "El ranking del otro socio debe conservarse.");
         assertEquals(0, club.getHistorial().getReservas().size(), "Las reservas del socio deben eliminarse.");
         assertEquals(0, club.getHistorial().getPartidosPractica().size(), "Los partidos de práctica del socio deben eliminarse.");
+    }
+
+    @Test
+    void testDarDeBajaSocioInscritoEnTorneoAbierto() throws Exception
+    {
+        club.registrarDisciplina(tenis);
+        inscribirEnTenis(ana, pedro);
+        TorneoIndividual torneo = crearTorneoAbierto("Abierto de Tenis", 8, false);
+        club.agregarTorneo(torneo);
+        club.inscribirEnTorneo(torneo, sencillos(ana));
+        club.inscribirEnTorneo(torneo, sencillos(pedro));
+
+        assertTrue(club.darDeBajaSocio(ana), "Un socio sin equipo inscrito en un torneo abierto debe poder darse de baja.");
+
+        assertEquals(1, torneo.getInscripciones().size(), "La inscripción del socio debe salir del torneo.");
+        assertNull(torneo.buscarInscripcion(ana), "El socio no debe seguir inscrito en el torneo.");
+
+        ClubSeneca otroClub = new ClubSeneca("Otro Club");
+        otroClub.setPersistencia(persistencia);
+        assertDoesNotThrow(() -> otroClub.cargarDatos(), "Después de la baja los datos guardados deben poder cargarse.");
+    }
+
+    @Test
+    void testDarDeBajaSocioEnTorneoEnCurso() throws Exception
+    {
+        inscribirEnTenis(ana, pedro);
+        TorneoIndividual torneo = crearTorneoAbierto("Abierto de Tenis", 8, false);
+        club.agregarTorneo(torneo);
+        club.inscribirEnTorneo(torneo, sencillos(ana));
+        club.inscribirEnTorneo(torneo, sencillos(pedro));
+        club.iniciarTorneo(torneo);
+
+        assertFalse(club.darDeBajaSocio(ana), "Un socio que juega un torneo en curso no puede darse de baja.");
+
+        assertNotNull(club.iniciarSesion("ana", "1234"), "El socio debe seguir en el club.");
+        assertNotNull(torneo.buscarInscripcion(ana), "El socio debe seguir inscrito en el torneo.");
     }
 
     @Test
@@ -933,6 +971,31 @@ public class ClubSenecaTest
     }
 
     @Test
+    void testReservarConBebidaCalienteEnCanchaRestringida()
+    {
+        ana.registrarBebidaCaliente(LocalDateTime.of(fecha, LocalTime.of(9, 50)));
+
+        assertNull(club.reservar(ana, padel, canchaPadel, fecha, LocalTime.of(10, 0), LocalTime.of(11, 0), 4, Modalidad.DOBLES), "Con una bebida caliente reciente no se puede reservar una cancha que no la permite.");
+        assertEquals(0, club.getHistorial().getReservas().size(), "No debe haber reservas.");
+    }
+
+    @Test
+    void testReservarConBebidaCalienteEnCanchaPermitida()
+    {
+        ana.registrarBebidaCaliente(LocalDateTime.of(fecha, LocalTime.of(9, 50)));
+
+        assertNotNull(club.reservar(ana, tenis, canchaTenis1, fecha, LocalTime.of(10, 0), LocalTime.of(11, 0), 2, Modalidad.SENCILLOS), "La cancha de tenis permite bebidas calientes.");
+    }
+
+    @Test
+    void testReservarDespuesDeLaBebidaCaliente()
+    {
+        ana.registrarBebidaCaliente(LocalDateTime.of(fecha, LocalTime.of(9, 0)));
+
+        assertNotNull(club.reservar(ana, padel, canchaPadel, fecha, LocalTime.of(10, 0), LocalTime.of(11, 0), 4, Modalidad.DOBLES), "Pasados 30 minutos de la bebida caliente se puede reservar.");
+    }
+
+    @Test
     void testReservarDosInstalacionesConCupo()
     {
         club.reservar(ana, tenis, canchaTenis1, fecha, LocalTime.of(10, 0), LocalTime.of(11, 0), 2, Modalidad.SENCILLOS);
@@ -1428,8 +1491,22 @@ public class ClubSenecaTest
 
         club.reabastecerTienda(pelotas, 3);
 
-        assertEquals(3, jsonDelClub().getJSONObject("tienda").getJSONArray("articulos").length(), "La tienda debe reflejar el reabastecimiento.");
+        assertEquals(1, jsonDelClub().getJSONObject("tienda").getJSONArray("articulos").length(), "El artículo debe quedar una sola vez en la tienda.");
+        assertEquals(8, jsonDelClub().getJSONObject("tienda").getJSONArray("articulos").getJSONObject(0).getInt("cantidad"), "La tienda debe reflejar el reabastecimiento.");
     }
+
+    @Test
+    void testReabastecerTiendaDosVeces()
+    {
+        Articulo pelotas = new Articulo("Pelotas", "Pelotas", 10000, 5);
+
+        club.reabastecerTienda(pelotas, 3);
+        club.reabastecerTienda(pelotas, 2);
+
+        assertEquals(1, club.getProductosDisponibles(Rubro.TIENDA).size(), "El artículo no debe repetirse.");
+        assertEquals(10, pelotas.getCantidad(), "La cantidad debe sumar los dos reabastecimientos.");
+    }
+
 
     @Test
     void testReabastecerTiendaConDatosInvalidos()
@@ -1450,7 +1527,8 @@ public class ClubSenecaTest
 
         club.reabasteceCafeteriaSocios(galletas, 2);
 
-        assertEquals(2, jsonDelClub().getJSONObject("cafeteria").getJSONArray("snacks").length(), "La cafetería debe reflejar el reabastecimiento.");
+        assertEquals(1, jsonDelClub().getJSONObject("cafeteria").getJSONArray("snacks").length(), "El producto debe quedar una sola vez en la cafetería.");
+        assertEquals(12, galletas.getCantidad(), "La cafetería debe reflejar el reabastecimiento.");
     }
 
     @Test
