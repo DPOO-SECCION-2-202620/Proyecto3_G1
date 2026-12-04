@@ -1,7 +1,10 @@
 package DeportesIndividuales;
 
+import java.time.LocalDate;
 import java.util.Map;
+import java.util.TreeMap;
 
+import org.json.JSONArray;
 import org.json.JSONObject;
 
 import Usuarios.Socio;
@@ -13,10 +16,12 @@ public class RankingJugadorDisciplina {
 	private double puntajeElo = 1000;
 	private Socio jugador;
 	private DisciplinaIndividual disciplina;
+	private TreeMap<LocalDate, Double> historialPuntajes;
 	
 	public RankingJugadorDisciplina(Socio jugador, DisciplinaIndividual disciplina) {
 		this.jugador = jugador;
 		this.disciplina = disciplina;
+		this.historialPuntajes = new TreeMap<>();
 	}
 	
 
@@ -42,11 +47,29 @@ public class RankingJugadorDisciplina {
 		this.puntajeElo = puntajeElo;
 	}
 
+	public void registrarPuntaje(LocalDate fecha) {
+		if (fecha != null) {
+			historialPuntajes.put(fecha, puntajeElo);
+		}
+	}
+
+	public Map<LocalDate, Double> getHistorialPuntajes() {
+		return new TreeMap<>(historialPuntajes);
+	}
+
 	public JSONObject toJSON() {
 		JSONObject json = new JSONObject();
 	    json.put("puntajeElo", puntajeElo);
 	    json.put("jugador", jugador.getLogin());
 	    json.put("disciplina", disciplina.getNombre());
+	    JSONArray jsonHistorial = new JSONArray();
+	    for (Map.Entry<LocalDate, Double> punto : historialPuntajes.entrySet()) {
+	    	JSONObject jsonPunto = new JSONObject();
+	    	jsonPunto.put("fecha", punto.getKey().toString());
+	    	jsonPunto.put("puntaje", punto.getValue());
+	    	jsonHistorial.put(jsonPunto);
+	    }
+	    json.put("historial", jsonHistorial);
 		return json;
 	}
 	
@@ -70,6 +93,13 @@ public class RankingJugadorDisciplina {
 
 		RankingJugadorDisciplina ranking = new RankingJugadorDisciplina((Socio) usuario, disciplina);
 		ranking.puntajeElo = json.getDouble("puntajeElo");
+		JSONArray jsonHistorial = json.optJSONArray("historial");
+		if (jsonHistorial != null) {
+			for (int indice = 0; indice < jsonHistorial.length(); indice++) {
+				JSONObject jsonPunto = jsonHistorial.getJSONObject(indice);
+				ranking.historialPuntajes.put(LocalDate.parse(jsonPunto.getString("fecha")), jsonPunto.getDouble("puntaje"));
+			}
+		}
 		return ranking;
 	}
 }

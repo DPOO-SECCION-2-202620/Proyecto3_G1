@@ -326,6 +326,7 @@ public class ClubSeneca {
 		for (Map.Entry<RankingJugadorDisciplina, Double> entrada : promediosRivales.entrySet()) {
 			RankingJugadorDisciplina rankingJugador = entrada.getKey();
 			rankingJugador.calcularPuntajeElo(entrada.getValue(), rankingJugador.getJugador().equals(ganador));
+			rankingJugador.registrarPuntaje(partido.getFecha());
 		}
 		guardarDatos();
 	}
@@ -638,6 +639,48 @@ public class ClubSeneca {
 	public List<RankingJugadorDisciplina> generarReporteDeportivo(){
 		List<RankingJugadorDisciplina> reporte = generadorReportes.reporteRankings(rankings);
 		return reporte;
+	}
+
+	public Map<ResultadoPartido, Integer> generarResultadosEquipo(Equipo equipo, TipoCompetencia tipo) {
+		return generadorReportes.resultadosEquipo(equipo, historial.getPartidos(), competencias, tipo);
+	}
+
+	public Map<ResultadoPartido, Integer> generarResultadosJugador(Socio jugador, DisciplinaIndividual disciplina) {
+		return generadorReportes.resultadosJugador(jugador, disciplina, historial.getPartidosPractica());
+	}
+
+	public List<String> getEstadisticasDisponibles(Equipo equipo) {
+		return generadorReportes.estadisticasDisponibles(equipo);
+	}
+
+	public Map<Socio, Integer> generarEstadisticaPorJugador(Equipo equipo, String estadistica, TipoCompetencia tipo) {
+		return generadorReportes.estadisticaPorJugador(equipo, estadistica, historial.getPartidos(), competencias, tipo);
+	}
+
+	public Map<LocalDate, Double> generarEvolucionRanking(Socio jugador, DisciplinaIndividual disciplina) {
+		return generadorReportes.evolucionRankingSemanal(getRanking(disciplina, jugador));
+	}
+
+	public Map<String, Integer> generarOcupacionTorneo(Torneo torneo) {
+		return generadorReportes.ocupacionTorneo(torneo);
+	}
+
+	public Map<LocalDate, Map<Rubro, Double>> generarIngresosSinImpuestos(LocalDate desde, int dias) {
+		return generadorReportes.ingresosSinImpuestos(ventas, desde, dias);
+	}
+
+	public Map<LocalDate, Integer> generarAsistenciaSemanal(Equipo equipo, LocalDate desde, int semanas) {
+		return generadorReportes.asistenciaSemanal(equipo, historial.getSesiones(), desde, semanas);
+	}
+
+	public Venta registrarMensualidad(Socio socio, double valor, LocalDate fecha) {
+		if (socio == null || !socio.estaActivo() || valor <= 0 || fecha == null) {
+			return null;
+		}
+		Venta mensualidad = new Venta(fecha, 0, valor, 0, 0, Rubro.MENSUALIDAD, socio, new ArrayList<>(), 0);
+		ventas.add(mensualidad);
+		guardarDatos();
+		return mensualidad;
 	}
 	
 	public void guardarDatos() {

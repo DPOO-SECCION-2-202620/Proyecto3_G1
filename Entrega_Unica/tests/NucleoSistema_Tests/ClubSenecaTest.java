@@ -53,8 +53,10 @@ import Instalaciones.CanchaPadel;
 import Instalaciones.CanchaTenis;
 import Instalaciones.Instalacion;
 import NucleoSistema.ClubSeneca;
+import NucleoSistema.GeneradorReportes;
 import NucleoSistema.Periodo;
 import NucleoSistema.Persistencia;
+import NucleoSistema.ResultadoPartido;
 import PartidosEquipo_Estadisticas.EstadisticaBaloncesto;
 import PartidosEquipo_Estadisticas.EstadisticaConjunto;
 import PartidosEquipo_Estadisticas.EstadisticaFutbol;
@@ -1098,6 +1100,39 @@ public class ClubSenecaTest
         assertTrue(partido.isFinalizado(), "El partido debe quedar finalizado.");
         assertEquals(1016, club.getRanking(tenis, ana).getPuntajeElo(), 0.001, "La ganadora debe subir 16 puntos.");
         assertEquals(984, club.getRanking(tenis, pedro).getPuntajeElo(), 0.001, "El perdedor debe bajar 16 puntos.");
+    }
+
+    @Test
+    void testFinalizarPartidoPracticaGuardaHistorialDelRanking()
+    {
+        club.inscribirEnDisciplina(ana, tenis, NivelJugador.INTERMEDIO);
+        club.inscribirEnDisciplina(pedro, tenis, NivelJugador.INTERMEDIO);
+        PartidoPractica partido = club.programarPartidoPractica(tenis, canchaTenis1, fecha, listaDe(ana, pedro));
+        List<EstadisticaPractica> estadisticas = new ArrayList<EstadisticaPractica>();
+        estadisticas.add(new EstadisticaRaqueta(2, ana, 12, 3, 5));
+        estadisticas.add(new EstadisticaRaqueta(0, pedro, 6, 1, 9));
+
+        club.finalizarPartidoPractica(partido, estadisticas);
+
+        assertEquals(1016, club.getRanking(tenis, ana).getHistorialPuntajes().get(fecha), 0.001, "El historial debe guardar el puntaje después del partido.");
+        assertEquals(1, club.generarEvolucionRanking(ana, tenis).size(), "La evolución debe tener una semana.");
+        assertEquals(1, club.generarResultadosJugador(ana, tenis).get(ResultadoPartido.VICTORIA), "Ana debe tener una victoria.");
+    }
+
+    @Test
+    void testGenerarOcupacionTorneo() throws Exception
+    {
+        inscribirEnTenis(ana, pedro);
+        club.getRanking(tenis, ana).setPuntajeElo(1100);
+        TorneoIndividual torneo = crearTorneoAbierto("Abierto de Tenis", 8, true);
+        club.inscribirEnTorneo(torneo, sencillos(ana));
+        club.inscribirEnTorneo(torneo, sencillos(pedro));
+
+        Map<String, Integer> ocupacion = club.generarOcupacionTorneo(torneo);
+
+        assertEquals(1, ocupacion.get(GeneradorReportes.CUPOS_PREFERENCIALES), "Ana ocupa un cupo preferencial.");
+        assertEquals(1, ocupacion.get(GeneradorReportes.CUPOS_NORMALES), "Pedro ocupa un cupo normal.");
+        assertEquals(6, ocupacion.get(GeneradorReportes.CUPOS_LIBRES), "Quedan seis cupos libres.");
     }
 
     @Test
@@ -3157,6 +3192,30 @@ public class ClubSenecaTest
 
         assertNotNull(equipo, "El administrador registrado debe poder operar sobre el club.");
         assertTrue(club.getEquipos().contains(equipo), "El equipo creado por el administrador debe estar en el club.");
+    }
+
+    @Test
+    void testRegistrarMensualidadSeVeEnLosIngresos() throws Exception
+    {
+        LocalDate fecha = LocalDate.of(2026, 11, 20);
+
+        Venta mensualidad = club.registrarMensualidad(ana, 150000, fecha);
+
+        assertNotNull(mensualidad, "La mensualidad de un socio activo debe registrarse.");
+        assertEquals(Rubro.MENSUALIDAD, mensualidad.getRubro(), "El rubro de la venta debe ser mensualidad.");
+        assertEquals(150000, club.generarIngresosSinImpuestos(fecha, 1).get(fecha).get(Rubro.MENSUALIDAD), 0.001,
+                "La mensualidad debe aparecer en los ingresos de ese día.");
+    }
+
+    @Test
+    void testRegistrarMensualidadInvalidaDevuelveNull() throws Exception
+    {
+        LocalDate fecha = LocalDate.of(2026, 11, 20);
+        club.darDeBajaSocio(pedro);
+
+        assertNull(club.registrarMensualidad(ana, 0, fecha), "Una mensualidad sin valor no se registra.");
+        assertNull(club.registrarMensualidad(null, 150000, fecha), "Una mensualidad sin socio no se registra.");
+        assertNull(club.registrarMensualidad(pedro, 150000, fecha), "Un socio dado de baja no paga mensualidad.");
     }
 
     @SuppressWarnings("unchecked")

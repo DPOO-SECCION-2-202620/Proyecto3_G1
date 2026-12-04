@@ -2,6 +2,7 @@ package DeportesIndividuales_Tests;
 
 import static org.junit.jupiter.api.Assertions.*;
 
+import java.time.LocalDate;
 import java.util.HashMap;
 import java.util.Map;
 
@@ -155,5 +156,40 @@ public class RankingJugadorDisciplinaTest
         IllegalArgumentException excepcion = assertThrows(IllegalArgumentException.class, () -> RankingJugadorDisciplina.fromJSON(json, mapaUsuarios, mapaDisciplinas), "Debe lanzarse IllegalArgumentException si la disciplina es desconocida.");
 
         assertEquals("Disciplina desconocida en ranking: Golf", excepcion.getMessage(), "El mensaje de la excepción no es el esperado.");
+    }
+
+    @Test
+    void testRegistrarPuntaje()
+    {
+        ranking.setPuntajeElo(1050);
+        ranking.registrarPuntaje(LocalDate.of(2026, 11, 2));
+
+        assertEquals(1, ranking.getHistorialPuntajes().size(), "El historial debe tener un punto.");
+        assertEquals(1050, ranking.getHistorialPuntajes().get(LocalDate.of(2026, 11, 2)), 0.001, "El punto del historial no es el esperado.");
+    }
+
+    @Test
+    void testRegistrarPuntajeMismoDiaReemplaza()
+    {
+        ranking.registrarPuntaje(LocalDate.of(2026, 11, 2));
+        ranking.setPuntajeElo(1030);
+        ranking.registrarPuntaje(LocalDate.of(2026, 11, 2));
+        ranking.registrarPuntaje(null);
+
+        assertEquals(1, ranking.getHistorialPuntajes().size(), "Un mismo día solo guarda un punto.");
+        assertEquals(1030, ranking.getHistorialPuntajes().get(LocalDate.of(2026, 11, 2)), 0.001, "Debe quedar el último puntaje del día.");
+    }
+
+    @Test
+    void testHistorialSeGuardaEnJSON()
+    {
+        ranking.setPuntajeElo(1016);
+        ranking.registrarPuntaje(LocalDate.of(2026, 11, 2));
+        ranking.setPuntajeElo(1001);
+        ranking.registrarPuntaje(LocalDate.of(2026, 11, 9));
+
+        RankingJugadorDisciplina cargado = RankingJugadorDisciplina.fromJSON(ranking.toJSON(), mapaUsuarios, mapaDisciplinas);
+
+        assertEquals(ranking.getHistorialPuntajes(), cargado.getHistorialPuntajes(), "El historial cargado debe ser igual al guardado.");
     }
 }
