@@ -25,7 +25,6 @@ import TorneosInternos.EstadoTorneo;
 import TorneosInternos.InscripcionTorneo;
 import TorneosInternos.Torneo;
 
-// Registra o corrige el ganador de un encuentro eligiéndolo en el cuadro del torneo.
 @SuppressWarnings("serial")
 public class PanelRegistrarGanador extends PanelTorneo implements ActionListener {
 

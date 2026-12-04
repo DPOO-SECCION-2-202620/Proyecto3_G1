@@ -42,14 +42,12 @@ import javax.swing.plaf.basic.BasicButtonUI;
 import org.jfree.chart.ChartFactory;
 import org.jfree.chart.StandardChartTheme;
 
-// Todos los parámetros visuales de la interfaz en un solo lugar: colores, letras, tamaños y textos.
 public class Tema {
 
-	// ---------- Colores principales
 	public static final Color AZUL = new Color(0x14123F);
 	public static final Color AZUL_HOVER = new Color(0x26245C);
 	public static final Color AZUL_BORDE_ENCABEZADO = new Color(0x45437A);
-	public static final Color AMARILLO = new Color(0xF5E94A);
+	public static final Color AMARILLO = new Color(0xFFE41E);
 	public static final Color ROJO = new Color(0xC62828);
 	public static final Color TINTA = new Color(0x1B1A22);
 	public static final Color TEXTO_SUAVE = new Color(0x55545F);
@@ -59,13 +57,14 @@ public class Tema {
 	public static final Color FONDO = new Color(0xF7F6F1);
 	public static final Color FONDO_TARJETA = Color.WHITE;
 	public static final Color FONDO_INFO = new Color(0xECEAF6);
+	public static final Color FONDO_DESHABILITADO = new Color(0xEDEBE3);
+	public static final Color TEXTO_DESHABILITADO = new Color(0x9A988F);
 	public static final Color SELECCION = new Color(0xFBF8D4);
 	public static final Color FONDO_ALERTA = new Color(0xFDE6D3);
 	public static final Color TEXTO_ALERTA = new Color(0x8A3B05);
 	public static final Color PUNTO_CONFIRMACION = new Color(0x7BD88F);
 	public static final Color PUNTO_ERROR = new Color(0xFF6B6B);
 
-	// ---------- Colores de las gráficas
 	public static final Color GRAFICA_VICTORIAS = AMARILLO;
 	public static final Color GRAFICA_DERROTAS = new Color(0x2C2A6B);
 	public static final Color GRAFICA_EMPATES = BORDE_CAMPO;
@@ -74,18 +73,18 @@ public class Tema {
 	public static final Color GRAFICA_SERIE_3 = new Color(0x8E8CC7);
 	public static final Color GRAFICA_LIBRES = LINEA;
 
-	// ---------- Letras
 	public static final String FUENTE_TEXTO = "Inter";
 	public static final String FUENTE_MARCA = "Archivo Black";
 	public static final float TAMANO_TEXTO = 15f;
 	public static final float TAMANO_TITULO_PANTALLA = 28f;
 	public static final float TAMANO_TITULO_ENCABEZADO = 20f;
-	public static final float TAMANO_MARCA = 26f;
+	public static final float TAMANO_MARCA = 34f;
+	public static final float TAMANO_SUBTITULO_MARCA = 13f;
+	public static final int SEPARACION_MARCA = 14;
 	public static final float TAMANO_SALUDO = 32f;
 	public static final float TAMANO_TITULO_LOGIN = 44f;
 	public static final float TAMANO_TEXTO_LOGIN = 19f;
 
-	// ---------- Medidas (píxeles)
 	public static final int ALTO_ENCABEZADO = 76;
 	public static final int ALTO_BOTON = 44;
 	public static final int ALTO_CAMPO = 40;
@@ -102,7 +101,6 @@ public class Tema {
 	public static final int ANCHO_VENTANA_LOGIN = 1100;
 	public static final int ALTO_VENTANA_LOGIN = 700;
 
-	// ---------- Textos
 	public static final String MARCA = "SÉNECA";
 	public static final String SUBTITULO_MARCA = "CLUB DEPORTIVO";
 	public static final String TITULO_LOGIN = "Club Deportivo Séneca";
@@ -115,7 +113,6 @@ public class Tema {
 	public static final boolean MOSTRAR_TELEFONO = true;
 	public static final String TELEFONO = "Tel: 356-879-6759";
 
-	// ---------- Tipos de botón (se marcan con Tema.tipoBoton)
 	public static final String BOTON_PRIMARIO = "primario";
 	public static final String BOTON_SECUNDARIO = "secundario";
 	public static final String BOTON_PELIGRO = "peligro";
@@ -155,7 +152,6 @@ public class Tema {
 					GraphicsEnvironment.getLocalGraphicsEnvironment().registerFont(Font.createFont(Font.TRUETYPE_FONT, entrada));
 				}
 			} catch (java.io.IOException | java.awt.FontFormatException excepcion) {
-				// Si la fuente no se puede cargar se usa la letra del sistema
 			}
 		}
 		familiasInstaladas = null;
@@ -179,6 +175,14 @@ public class Tema {
 		UIManager.put("ComboBox.selectionBackground", SELECCION);
 		UIManager.put("ComboBox.selectionForeground", TINTA);
 		UIManager.put("ComboBox.background", Color.WHITE);
+		String[] campos = { "TextField", "PasswordField", "FormattedTextField" };
+		for (String campo : campos) {
+			UIManager.put(campo + ".inactiveBackground", new javax.swing.plaf.ColorUIResource(FONDO_DESHABILITADO));
+			UIManager.put(campo + ".disabledBackground", new javax.swing.plaf.ColorUIResource(FONDO_DESHABILITADO));
+			UIManager.put(campo + ".inactiveForeground", new javax.swing.plaf.ColorUIResource(TEXTO_DESHABILITADO));
+		}
+		UIManager.put("ComboBox.disabledBackground", new javax.swing.plaf.ColorUIResource(FONDO_DESHABILITADO));
+		UIManager.put("ComboBox.disabledForeground", new javax.swing.plaf.ColorUIResource(TEXTO_DESHABILITADO));
 		UIManager.put("TabbedPane.selected", AMARILLO);
 		UIManager.put("TabbedPane.contentAreaColor", FONDO_TARJETA);
 		UIManager.put("TitledBorder.titleColor", TINTA);
@@ -195,7 +199,6 @@ public class Tema {
 		ChartFactory.setChartTheme(temaGraficas);
 	}
 
-	// ---------- Marcas para personalizar componentes
 
 	public static <T extends AbstractButton> T tipoBoton(T boton, String tipo) {
 		boton.putClientProperty(PROPIEDAD_TIPO, tipo);
@@ -207,7 +210,6 @@ public class Tema {
 		return componente;
 	}
 
-	// ---------- Aplicar el tema a una ventana o panel ya armado
 
 	public static void aplicar(Component componente) {
 		aplicar(componente, FONDO);
@@ -232,12 +234,13 @@ public class Tema {
 			boolean dentroDeSelector = campo.getParent() != null && campo.getParent().getParent() instanceof JSpinner;
 			if (dentroDeSelector) {
 				campo.setBorder(BorderFactory.createEmptyBorder(0, 8, 0, 4));
-				campo.setBackground(Color.WHITE);
+				campo.setBackground(new javax.swing.plaf.ColorUIResource(Color.WHITE));
 				return;
 			}
 			campo.setBorder(BorderFactory.createCompoundBorder(new BordeRedondeado(BORDE_CAMPO, RADIO_BOTON),
 					BorderFactory.createEmptyBorder(4, componente instanceof JSpinner ? 2 : 10, 4, componente instanceof JSpinner ? 2 : 10)));
-			campo.setBackground(Color.WHITE);
+			boolean activo = campo.isEnabled() && (!(campo instanceof JTextField) || ((JTextField) campo).isEditable());
+			campo.setBackground(new javax.swing.plaf.ColorUIResource(activo ? Color.WHITE : FONDO_DESHABILITADO));
 			Dimension tamano = campo.getPreferredSize();
 			campo.setPreferredSize(new Dimension(Math.max(tamano.width, componente instanceof JSpinner ? 90 : 0),
 					Math.max(tamano.height, ALTO_CAMPO)));
@@ -299,7 +302,6 @@ public class Tema {
 		}
 	}
 
-	// ---------- Íconos (PNG blancos en InterfazGrafica/iconos que se tiñen del color pedido)
 
 	public static ImageIcon icono(String nombre, int tamano, Color color) {
 		try {
@@ -323,7 +325,6 @@ public class Tema {
 		}
 	}
 
-	// ---------- Piezas reutilizables
 
 	@SuppressWarnings("serial")
 	public static class Tarjeta extends JPanel {
@@ -424,7 +425,7 @@ public class Tema {
 
 		@Override
 		public void paintCurrentValueBackground(Graphics graficos, java.awt.Rectangle limites, boolean conFoco) {
-			graficos.setColor(Color.WHITE);
+			graficos.setColor(comboBox.isEnabled() ? Color.WHITE : FONDO_DESHABILITADO);
 			graficos.fillRect(limites.x, limites.y, limites.width, limites.height);
 		}
 	}

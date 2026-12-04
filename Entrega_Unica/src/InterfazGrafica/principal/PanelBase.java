@@ -17,7 +17,6 @@ import Excepciones.ReglaNegocioException;
 import NucleoSistema.ClubSeneca;
 import Usuarios.Usuario;
 
-// Base de todas las pantallas: cumple el papel que tenía OpcionMenu en la consola.
 @SuppressWarnings("serial")
 public abstract class PanelBase extends JPanel implements Scrollable {
 

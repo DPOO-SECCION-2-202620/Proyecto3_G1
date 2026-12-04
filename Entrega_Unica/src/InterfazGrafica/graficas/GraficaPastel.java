@@ -13,7 +13,6 @@ import InterfazGrafica.principal.Tema;
 import NucleoSistema.ClubSeneca;
 import NucleoSistema.ResultadoPartido;
 
-// Victorias, derrotas y empates de un equipo (partidos internos y externos) o de un jugador (partidos de práctica).
 public class GraficaPastel extends GraficaBase {
 
 	public GraficaPastel(ClubSeneca club) {

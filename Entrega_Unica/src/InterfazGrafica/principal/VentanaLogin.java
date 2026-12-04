@@ -22,7 +22,6 @@ import Usuarios.ParticipanteExterno;
 import Usuarios.Socio;
 import Usuarios.Usuario;
 
-// Ventana de entrada: muestra el PanelLogin o el PanelRegistro y abre la ventana del rol al iniciar sesión.
 @SuppressWarnings("serial")
 public class VentanaLogin extends JFrame {
 

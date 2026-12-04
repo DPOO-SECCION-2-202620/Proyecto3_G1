@@ -5,20 +5,7 @@
       "rondaActual": 0,
       "estado": "INSCRIPCIONES_ABIERTAS",
       "tipo": "INDIVIDUAL",
-      "inscripciones": [
-        {
-          "tipo": "INDIVIDUAL",
-          "jugador": "ana",
-          "preferencial": true,
-          "montoPagado": 0
-        },
-        {
-          "tipo": "INDIVIDUAL",
-          "jugador": "jugador01",
-          "preferencial": false,
-          "montoPagado": 0
-        }
-      ],
+      "inscripciones": [],
       "premios": [],
       "encuentros": [],
       "cupos": 4,
@@ -36,12 +23,7 @@
       "estado": "INSCRIPCIONES_ABIERTAS",
       "tipo": "CONJUNTO",
       "deporte": "Futbol",
-      "inscripciones": [{
-        "tipo": "EQUIPO",
-        "equipo": "Cerros FC",
-        "preferencial": true,
-        "montoPagado": 50000
-      }],
+      "inscripciones": [],
       "premios": [],
       "categoria": "MAYORES",
       "encuentros": [],
@@ -50,6 +32,385 @@
       "nombre": "Mini-campeonato Futbol Mayores",
       "fechaInicio": "2026-12-20",
       "fechaLimitePreferencial": "2026-12-13"
+    },
+    {
+      "rondaActual": 0,
+      "estado": "INSCRIPCIONES_ABIERTAS",
+      "tipo": "INDIVIDUAL",
+      "inscripciones": [{
+        "tipo": "INDIVIDUAL",
+        "jugador": "jugador02",
+        "preferencial": false,
+        "montoPagado": 0,
+        "companero": "jugador03"
+      }],
+      "premios": [],
+      "encuentros": [],
+      "cupos": 4,
+      "competitivo": false,
+      "nombre": "Tenis Dobles Intermedio",
+      "fechaInicio": "2026-12-20",
+      "modalidad": "DOBLES",
+      "disciplina": "Tenis",
+      "fechaLimitePreferencial": "2026-12-13",
+      "nivel": "INTERMEDIO"
+    },
+    {
+      "rondaActual": 0,
+      "estado": "INSCRIPCIONES_ABIERTAS",
+      "tipo": "INDIVIDUAL",
+      "inscripciones": [],
+      "premios": [],
+      "encuentros": [],
+      "cupos": 8,
+      "competitivo": false,
+      "nombre": "Copa Padel Dobles",
+      "fechaInicio": "2026-12-27",
+      "modalidad": "DOBLES",
+      "disciplina": "Padel",
+      "fechaLimitePreferencial": "2026-12-20",
+      "nivel": "INTERMEDIO"
+    },
+    {
+      "tarifa": 20000,
+      "rondaActual": 0,
+      "estado": "INSCRIPCIONES_ABIERTAS",
+      "tipo": "INDIVIDUAL",
+      "inscripciones": [],
+      "premios": [],
+      "encuentros": [],
+      "cupos": 4,
+      "competitivo": true,
+      "nombre": "Copa Tenis de Mesa",
+      "fechaInicio": "2026-12-27",
+      "modalidad": "SENCILLOS",
+      "disciplina": "TenisDeMesa",
+      "fechaLimitePreferencial": "2026-12-20",
+      "nivel": "PRINCIPIANTE"
+    },
+    {
+      "rondaActual": 1,
+      "estado": "EN_CURSO",
+      "tipo": "INDIVIDUAL",
+      "inscripciones": [
+        {
+          "tipo": "INDIVIDUAL",
+          "jugador": "jugador04",
+          "preferencial": false,
+          "montoPagado": 0
+        },
+        {
+          "tipo": "INDIVIDUAL",
+          "jugador": "jugador05",
+          "preferencial": false,
+          "montoPagado": 0
+        },
+        {
+          "tipo": "INDIVIDUAL",
+          "jugador": "jugador06",
+          "preferencial": false,
+          "montoPagado": 0
+        },
+        {
+          "tipo": "INDIVIDUAL",
+          "jugador": "jugador01",
+          "preferencial": false,
+          "montoPagado": 0
+        }
+      ],
+      "premios": [],
+      "encuentros": [
+        {
+          "participanteA": 0,
+          "ronda": 1,
+          "participanteB": 1
+        },
+        {
+          "participanteA": 2,
+          "ronda": 1,
+          "participanteB": 3
+        }
+      ],
+      "cupos": 4,
+      "competitivo": false,
+      "nombre": "Relampago Tenis (4 inscritos)",
+      "fechaInicio": "2026-12-20",
+      "modalidad": "SENCILLOS",
+      "disciplina": "Tenis",
+      "fechaLimitePreferencial": "2026-12-03",
+      "nivel": "INTERMEDIO"
+    },
+    {
+      "rondaActual": 0,
+      "estado": "INSCRIPCIONES_ABIERTAS",
+      "tipo": "INDIVIDUAL",
+      "inscripciones": [
+        {
+          "tipo": "INDIVIDUAL",
+          "jugador": "jugador04",
+          "preferencial": false,
+          "montoPagado": 0
+        },
+        {
+          "tipo": "INDIVIDUAL",
+          "jugador": "jugador05",
+          "preferencial": false,
+          "montoPagado": 0
+        },
+        {
+          "tipo": "INDIVIDUAL",
+          "jugador": "jugador06",
+          "preferencial": false,
+          "montoPagado": 0
+        }
+      ],
+      "premios": [],
+      "encuentros": [],
+      "cupos": 4,
+      "competitivo": false,
+      "nombre": "Relampago Tenis (3 inscritos)",
+      "fechaInicio": "2026-12-20",
+      "modalidad": "SENCILLOS",
+      "disciplina": "Tenis",
+      "fechaLimitePreferencial": "2026-12-03",
+      "nivel": "INTERMEDIO"
+    },
+    {
+      "rondaActual": 1,
+      "estado": "EN_CURSO",
+      "tipo": "INDIVIDUAL",
+      "inscripciones": [
+        {
+          "tipo": "INDIVIDUAL",
+          "jugador": "ana",
+          "preferencial": false,
+          "montoPagado": 0
+        },
+        {
+          "tipo": "INDIVIDUAL",
+          "jugador": "jugador01",
+          "preferencial": false,
+          "montoPagado": 0
+        },
+        {
+          "tipo": "INDIVIDUAL",
+          "jugador": "jugador02",
+          "preferencial": false,
+          "montoPagado": 0
+        },
+        {
+          "tipo": "INDIVIDUAL",
+          "jugador": "jugador03",
+          "preferencial": false,
+          "montoPagado": 0
+        },
+        {
+          "tipo": "INDIVIDUAL",
+          "jugador": "jugador04",
+          "preferencial": false,
+          "montoPagado": 0
+        },
+        {
+          "tipo": "INDIVIDUAL",
+          "jugador": "jugador05",
+          "preferencial": false,
+          "montoPagado": 0
+        },
+        {
+          "tipo": "INDIVIDUAL",
+          "jugador": "jugador06",
+          "preferencial": false,
+          "montoPagado": 0
+        },
+        {
+          "tipo": "INDIVIDUAL",
+          "jugador": "valentina",
+          "preferencial": false,
+          "montoPagado": 0
+        }
+      ],
+      "premios": [],
+      "encuentros": [
+        {
+          "participanteA": 0,
+          "ronda": 1,
+          "ganador": 0,
+          "participanteB": 1
+        },
+        {
+          "participanteA": 2,
+          "ronda": 1,
+          "participanteB": 3
+        },
+        {
+          "participanteA": 4,
+          "ronda": 1,
+          "participanteB": 5
+        },
+        {
+          "participanteA": 6,
+          "ronda": 1,
+          "participanteB": 7
+        }
+      ],
+      "cupos": 8,
+      "competitivo": false,
+      "nombre": "Copa Tenis Otoño",
+      "fechaInicio": "2026-12-02",
+      "modalidad": "SENCILLOS",
+      "disciplina": "Tenis",
+      "fechaLimitePreferencial": "2026-11-25",
+      "nivel": "INTERMEDIO"
+    },
+    {
+      "rondaActual": 1,
+      "estado": "FINALIZADO",
+      "tipo": "INDIVIDUAL",
+      "inscripciones": [
+        {
+          "tipo": "INDIVIDUAL",
+          "jugador": "ana",
+          "preferencial": false,
+          "montoPagado": 0
+        },
+        {
+          "tipo": "INDIVIDUAL",
+          "jugador": "jugador02",
+          "preferencial": false,
+          "montoPagado": 0
+        }
+      ],
+      "premios": [
+        {
+          "puesto": 1,
+          "indiceBono": 0,
+          "jugador": "ana",
+          "montoEfectivo": 0
+        },
+        {
+          "puesto": 2,
+          "indiceBono": 0,
+          "jugador": "jugador02",
+          "montoEfectivo": 0
+        }
+      ],
+      "encuentros": [{
+        "participanteA": 0,
+        "ronda": 1,
+        "ganador": 0,
+        "participanteB": 1
+      }],
+      "cupos": 2,
+      "competitivo": false,
+      "nombre": "Copa Tenis Invierno",
+      "fechaInicio": "2026-11-04",
+      "modalidad": "SENCILLOS",
+      "disciplina": "Tenis",
+      "fechaLimitePreferencial": "2026-10-28",
+      "nivel": "INTERMEDIO"
+    },
+    {
+      "tarifa": 30000,
+      "rondaActual": 2,
+      "estado": "FINALIZADO",
+      "tipo": "INDIVIDUAL",
+      "inscripciones": [
+        {
+          "tipo": "INDIVIDUAL",
+          "jugador": "jugador03",
+          "preferencial": false,
+          "montoPagado": 30000
+        },
+        {
+          "tipo": "INDIVIDUAL",
+          "jugador": "jugador04",
+          "preferencial": false,
+          "montoPagado": 30000
+        },
+        {
+          "tipo": "INDIVIDUAL",
+          "jugador": "jugador05",
+          "preferencial": false,
+          "montoPagado": 30000
+        },
+        {
+          "tipo": "INDIVIDUAL",
+          "jugador": "jugador06",
+          "preferencial": false,
+          "montoPagado": 30000
+        }
+      ],
+      "premios": [
+        {
+          "puesto": 1,
+          "jugador": "jugador03",
+          "montoEfectivo": 60000
+        },
+        {
+          "puesto": 2,
+          "jugador": "jugador05",
+          "montoEfectivo": 24000
+        }
+      ],
+      "encuentros": [
+        {
+          "participanteA": 0,
+          "ronda": 1,
+          "ganador": 0,
+          "participanteB": 1
+        },
+        {
+          "participanteA": 2,
+          "ronda": 1,
+          "ganador": 2,
+          "participanteB": 3
+        },
+        {
+          "participanteA": 0,
+          "ronda": 2,
+          "ganador": 0,
+          "participanteB": 2
+        }
+      ],
+      "cupos": 4,
+      "competitivo": true,
+      "nombre": "Copa Tenis Competitiva",
+      "fechaInicio": "2026-11-14",
+      "modalidad": "SENCILLOS",
+      "disciplina": "Tenis",
+      "fechaLimitePreferencial": "2026-11-07",
+      "nivel": "INTERMEDIO"
+    },
+    {
+      "rondaActual": 0,
+      "estado": "INSCRIPCIONES_ABIERTAS",
+      "tipo": "CONJUNTO",
+      "deporte": "Baloncesto",
+      "inscripciones": [],
+      "premios": [],
+      "categoria": "MAYORES",
+      "encuentros": [],
+      "cupos": 4,
+      "competitivo": false,
+      "nombre": "Liga Baloncesto Mayores",
+      "fechaInicio": "2026-12-20",
+      "fechaLimitePreferencial": "2026-12-13"
+    },
+    {
+      "rondaActual": 0,
+      "estado": "INSCRIPCIONES_ABIERTAS",
+      "tipo": "INDIVIDUAL",
+      "inscripciones": [],
+      "premios": [],
+      "encuentros": [],
+      "cupos": 8,
+      "competitivo": false,
+      "nombre": "Torneo Ping Pong Dobles",
+      "fechaInicio": "2026-12-18",
+      "modalidad": "DOBLES",
+      "disciplina": "TenisDeMesa",
+      "fechaLimitePreferencial": "2026-12-11",
+      "nivel": "INTERMEDIO"
     }
   ],
   "deportes": [],
@@ -157,10 +518,20 @@
     {
       "password": "clave1",
       "tipo": "Socio",
-      "inscripcionesIndividuales": [{
-        "disciplina": "Tenis",
-        "nivel": "INTERMEDIO"
-      }],
+      "inscripcionesIndividuales": [
+        {
+          "disciplina": "Tenis",
+          "nivel": "INTERMEDIO"
+        },
+        {
+          "disciplina": "Padel",
+          "nivel": "INTERMEDIO"
+        },
+        {
+          "disciplina": "TenisDeMesa",
+          "nivel": "PRINCIPIANTE"
+        }
+      ],
       "puntosFidelidad": 0,
       "login": "jugador01",
       "bonos": [],
@@ -171,13 +542,27 @@
     {
       "password": "clave2",
       "tipo": "Socio",
-      "inscripcionesIndividuales": [{
-        "disciplina": "Tenis",
-        "nivel": "INTERMEDIO"
-      }],
+      "inscripcionesIndividuales": [
+        {
+          "disciplina": "Tenis",
+          "nivel": "INTERMEDIO"
+        },
+        {
+          "disciplina": "Padel",
+          "nivel": "INTERMEDIO"
+        },
+        {
+          "disciplina": "TenisDeMesa",
+          "nivel": "PRINCIPIANTE"
+        }
+      ],
       "puntosFidelidad": 0,
       "login": "jugador02",
-      "bonos": [],
+      "bonos": [{
+        "usado": false,
+        "porcentaje": 0.1,
+        "torneoOrigen": "Copa Tenis Invierno"
+      }],
       "nombre": "Jugador 2",
       "edad": 21,
       "activo": true
@@ -185,10 +570,20 @@
     {
       "password": "clave3",
       "tipo": "Socio",
-      "inscripcionesIndividuales": [{
-        "disciplina": "Tenis",
-        "nivel": "INTERMEDIO"
-      }],
+      "inscripcionesIndividuales": [
+        {
+          "disciplina": "Tenis",
+          "nivel": "INTERMEDIO"
+        },
+        {
+          "disciplina": "Padel",
+          "nivel": "INTERMEDIO"
+        },
+        {
+          "disciplina": "TenisDeMesa",
+          "nivel": "PRINCIPIANTE"
+        }
+      ],
       "puntosFidelidad": 0,
       "login": "jugador03",
       "bonos": [],
@@ -199,7 +594,20 @@
     {
       "password": "clave4",
       "tipo": "Socio",
-      "inscripcionesIndividuales": [],
+      "inscripcionesIndividuales": [
+        {
+          "disciplina": "Tenis",
+          "nivel": "INTERMEDIO"
+        },
+        {
+          "disciplina": "Padel",
+          "nivel": "INTERMEDIO"
+        },
+        {
+          "disciplina": "TenisDeMesa",
+          "nivel": "PRINCIPIANTE"
+        }
+      ],
       "puntosFidelidad": 0,
       "login": "jugador04",
       "bonos": [],
@@ -210,7 +618,10 @@
     {
       "password": "clave5",
       "tipo": "Socio",
-      "inscripcionesIndividuales": [],
+      "inscripcionesIndividuales": [{
+        "disciplina": "Tenis",
+        "nivel": "INTERMEDIO"
+      }],
       "puntosFidelidad": 0,
       "login": "jugador05",
       "bonos": [],
@@ -221,7 +632,10 @@
     {
       "password": "clave6",
       "tipo": "Socio",
-      "inscripcionesIndividuales": [],
+      "inscripcionesIndividuales": [{
+        "disciplina": "Tenis",
+        "nivel": "INTERMEDIO"
+      }],
       "puntosFidelidad": 0,
       "login": "jugador06",
       "bonos": [],
@@ -265,13 +679,27 @@
     {
       "password": "clave-ana",
       "tipo": "Socio",
-      "inscripcionesIndividuales": [{
-        "disciplina": "Tenis",
-        "nivel": "INTERMEDIO"
-      }],
-      "puntosFidelidad": 0,
+      "inscripcionesIndividuales": [
+        {
+          "disciplina": "Tenis",
+          "nivel": "INTERMEDIO"
+        },
+        {
+          "disciplina": "Padel",
+          "nivel": "INTERMEDIO"
+        },
+        {
+          "disciplina": "TenisDeMesa",
+          "nivel": "PRINCIPIANTE"
+        }
+      ],
+      "puntosFidelidad": 803,
       "login": "ana",
-      "bonos": [],
+      "bonos": [{
+        "usado": true,
+        "porcentaje": 0.25,
+        "torneoOrigen": "Copa Tenis Invierno"
+      }],
       "nombre": "Ana Torres",
       "edad": 24,
       "activo": true
@@ -301,158 +729,15 @@
       "edad": 20
     },
     {
-      "password": "clave",
+      "password": "clave-retirado",
       "tipo": "Socio",
       "inscripcionesIndividuales": [],
       "puntosFidelidad": 0,
-      "login": "andes1",
+      "login": "retirado",
       "bonos": [],
-      "nombre": "Rival Andes 1",
-      "edad": 21,
-      "activo": true
-    },
-    {
-      "password": "clave",
-      "tipo": "Socio",
-      "inscripcionesIndividuales": [],
-      "puntosFidelidad": 0,
-      "login": "andes2",
-      "bonos": [],
-      "nombre": "Rival Andes 2",
-      "edad": 22,
-      "activo": true
-    },
-    {
-      "password": "clave",
-      "tipo": "Socio",
-      "inscripcionesIndividuales": [],
-      "puntosFidelidad": 0,
-      "login": "andes3",
-      "bonos": [],
-      "nombre": "Rival Andes 3",
-      "edad": 23,
-      "activo": true
-    },
-    {
-      "password": "clave",
-      "tipo": "Socio",
-      "inscripcionesIndividuales": [],
-      "puntosFidelidad": 0,
-      "login": "andes4",
-      "bonos": [],
-      "nombre": "Rival Andes 4",
-      "edad": 24,
-      "activo": true
-    },
-    {
-      "password": "clave",
-      "tipo": "Socio",
-      "inscripcionesIndividuales": [],
-      "puntosFidelidad": 0,
-      "login": "andes5",
-      "bonos": [],
-      "nombre": "Rival Andes 5",
-      "edad": 25,
-      "activo": true
-    },
-    {
-      "password": "clave",
-      "tipo": "Socio",
-      "inscripcionesIndividuales": [],
-      "puntosFidelidad": 0,
-      "login": "andes6",
-      "bonos": [],
-      "nombre": "Rival Andes 6",
-      "edad": 26,
-      "activo": true
-    },
-    {
-      "password": "clave",
-      "tipo": "Socio",
-      "inscripcionesIndividuales": [],
-      "puntosFidelidad": 0,
-      "login": "andes7",
-      "bonos": [],
-      "nombre": "Rival Andes 7",
-      "edad": 27,
-      "activo": true
-    },
-    {
-      "password": "clave",
-      "tipo": "Socio",
-      "inscripcionesIndividuales": [],
-      "puntosFidelidad": 0,
-      "login": "andes8",
-      "bonos": [],
-      "nombre": "Rival Andes 8",
-      "edad": 28,
-      "activo": true
-    },
-    {
-      "password": "clave",
-      "tipo": "Socio",
-      "inscripcionesIndividuales": [],
-      "puntosFidelidad": 0,
-      "login": "basket1",
-      "bonos": [],
-      "nombre": "Rival Basket 1",
-      "edad": 23,
-      "activo": true
-    },
-    {
-      "password": "clave",
-      "tipo": "Socio",
-      "inscripcionesIndividuales": [],
-      "puntosFidelidad": 0,
-      "login": "basket2",
-      "bonos": [],
-      "nombre": "Rival Basket 2",
-      "edad": 24,
-      "activo": true
-    },
-    {
-      "password": "clave",
-      "tipo": "Socio",
-      "inscripcionesIndividuales": [],
-      "puntosFidelidad": 0,
-      "login": "basket3",
-      "bonos": [],
-      "nombre": "Rival Basket 3",
-      "edad": 25,
-      "activo": true
-    },
-    {
-      "password": "clave",
-      "tipo": "Socio",
-      "inscripcionesIndividuales": [],
-      "puntosFidelidad": 0,
-      "login": "basket4",
-      "bonos": [],
-      "nombre": "Rival Basket 4",
-      "edad": 26,
-      "activo": true
-    },
-    {
-      "password": "clave",
-      "tipo": "Socio",
-      "inscripcionesIndividuales": [],
-      "puntosFidelidad": 0,
-      "login": "basket5",
-      "bonos": [],
-      "nombre": "Rival Basket 5",
-      "edad": 27,
-      "activo": true
-    },
-    {
-      "password": "clave",
-      "tipo": "Socio",
-      "inscripcionesIndividuales": [],
-      "puntosFidelidad": 0,
-      "login": "basket6",
-      "bonos": [],
-      "nombre": "Rival Basket 6",
-      "edad": 28,
-      "activo": true
+      "nombre": "Socio Retirado",
+      "edad": 30,
+      "activo": false
     }
   ],
   "cafeteria": {
@@ -464,633 +749,30 @@
       "cantidad": 26,
       "nombre": "Barra de cereal"
     }],
-    "bebidas": [{
-      "precio": 3000,
-      "tipo": "Bebida",
-      "caliente": false,
-      "categoria": "Bebida fría",
-      "cantidad": 31,
-      "nombre": "Agua"
-    }]
+    "bebidas": [
+      {
+        "precio": 3000,
+        "tipo": "Bebida",
+        "caliente": false,
+        "categoria": "Bebida fría",
+        "cantidad": 31,
+        "nombre": "Agua"
+      },
+      {
+        "precio": 3500,
+        "tipo": "Bebida",
+        "caliente": true,
+        "categoria": "Bebida caliente",
+        "cantidad": 41,
+        "nombre": "Café"
+      }
+    ]
   },
   "nombre": "Club Seneca",
-  "competencias": [
-    {
-      "tipo": "TorneoCerros",
-      "deporte": {
-        "minimoJugadores": 7,
-        "nombre": "Futbol"
-      },
-      "categoria": "MAYORES",
-      "inscripciones": [{
-        "nomina": [
-          {
-            "controlSanciones": {
-              "amarillasAcumuladas": 0,
-              "estado": "HABILITADO"
-            },
-            "jugador": "jugador01"
-          },
-          {
-            "controlSanciones": {
-              "amarillasAcumuladas": 0,
-              "estado": "HABILITADO"
-            },
-            "jugador": "jugador02"
-          },
-          {
-            "controlSanciones": {
-              "amarillasAcumuladas": 0,
-              "estado": "HABILITADO"
-            },
-            "jugador": "jugador03"
-          },
-          {
-            "controlSanciones": {
-              "amarillasAcumuladas": 0,
-              "estado": "HABILITADO"
-            },
-            "jugador": "jugador04"
-          },
-          {
-            "controlSanciones": {
-              "amarillasAcumuladas": 0,
-              "estado": "HABILITADO"
-            },
-            "jugador": "jugador05"
-          },
-          {
-            "controlSanciones": {
-              "amarillasAcumuladas": 0,
-              "estado": "HABILITADO"
-            },
-            "jugador": "jugador06"
-          },
-          {
-            "controlSanciones": {
-              "amarillasAcumuladas": 0,
-              "estado": "HABILITADO"
-            },
-            "jugador": "jugador07"
-          }
-        ],
-        "equipo": "Cerros FC"
-      }],
-      "entidadOrganizadora": "Grupo Deportivo Universitario Los Cerros",
-      "nominaMinima": 7,
-      "listaPartidos": [
-        {
-          "escenario": "Estadio Universidad del Norte",
-          "fecha": "2026-11-12",
-          "estadisticasConjunto": [
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador01",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 0
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador02",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 1
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador03",
-              "tarjetasAmarillas": 0,
-              "goles": 1,
-              "asistencias": 0
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador04",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 0
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador05",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 0
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador06",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 0
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador07",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 1
-            }
-          ],
-          "tipo": "PartidoExterno",
-          "marcadorPropio": 1,
-          "marcadorRival": 0,
-          "equipo": "Cerros FC",
-          "institucionRival": "Universidad del Norte"
-        },
-        {
-          "escenario": "Estadio Universidad del Norte",
-          "fecha": "2026-11-19",
-          "estadisticasConjunto": [
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador01",
-              "tarjetasAmarillas": 0,
-              "goles": 1,
-              "asistencias": 0
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador02",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 0
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador03",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 1
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador04",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 1
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador05",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 0
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador06",
-              "tarjetasAmarillas": 0,
-              "goles": 1,
-              "asistencias": 0
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador07",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 1
-            }
-          ],
-          "tipo": "PartidoExterno",
-          "marcadorPropio": 2,
-          "marcadorRival": 3,
-          "equipo": "Cerros FC",
-          "institucionRival": "Universidad del Norte"
-        },
-        {
-          "escenario": "Estadio Universidad del Norte",
-          "fecha": "2026-11-26",
-          "estadisticasConjunto": [
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador01",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 0
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador02",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 1
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador03",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 1
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador04",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 0
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador05",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 1
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador06",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 1
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador07",
-              "tarjetasAmarillas": 0,
-              "goles": 1,
-              "asistencias": 0
-            }
-          ],
-          "tipo": "PartidoExterno",
-          "marcadorPropio": 1,
-          "marcadorRival": 1,
-          "equipo": "Cerros FC",
-          "institucionRival": "Universidad del Norte"
-        }
-      ],
-      "tablaPosiciones": [{
-        "equipo": "Cerros FC",
-        "puntos": 4
-      }],
-      "formatoJuego": "Liga",
-      "nombre": "Torneo de los Cerros 2026",
-      "anio": 2026
-    },
-    {
-      "tipo": "ASCUN",
-      "fase": "GRUPOS",
-      "deporte": {
-        "minimoJugadores": 7,
-        "nombre": "Futbol"
-      },
-      "categoria": "MAYORES",
-      "inscripciones": [{
-        "nomina": [
-          {
-            "controlSanciones": {
-              "amarillasAcumuladas": 0,
-              "estado": "HABILITADO"
-            },
-            "jugador": "jugador01"
-          },
-          {
-            "controlSanciones": {
-              "amarillasAcumuladas": 0,
-              "estado": "HABILITADO"
-            },
-            "jugador": "jugador02"
-          },
-          {
-            "controlSanciones": {
-              "amarillasAcumuladas": 0,
-              "estado": "HABILITADO"
-            },
-            "jugador": "jugador03"
-          },
-          {
-            "controlSanciones": {
-              "amarillasAcumuladas": 0,
-              "estado": "HABILITADO"
-            },
-            "jugador": "jugador04"
-          },
-          {
-            "controlSanciones": {
-              "amarillasAcumuladas": 0,
-              "estado": "HABILITADO"
-            },
-            "jugador": "jugador05"
-          },
-          {
-            "controlSanciones": {
-              "amarillasAcumuladas": 0,
-              "estado": "HABILITADO"
-            },
-            "jugador": "jugador06"
-          },
-          {
-            "controlSanciones": {
-              "amarillasAcumuladas": 0,
-              "estado": "HABILITADO"
-            },
-            "jugador": "jugador07"
-          }
-        ],
-        "equipo": "Cerros FC"
-      }],
-      "entidadOrganizadora": "ASCUN",
-      "nominaMinima": 7,
-      "listaPartidos": [
-        {
-          "escenario": "Estadio Universidad Central",
-          "fecha": "2026-11-05",
-          "estadisticasConjunto": [
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador01",
-              "tarjetasAmarillas": 0,
-              "goles": 1,
-              "asistencias": 0
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador02",
-              "tarjetasAmarillas": 0,
-              "goles": 1,
-              "asistencias": 1
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador03",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 0
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador04",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 0
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador05",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 0
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador06",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 0
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador07",
-              "tarjetasAmarillas": 0,
-              "goles": 1,
-              "asistencias": 0
-            }
-          ],
-          "tipo": "PartidoExterno",
-          "marcadorPropio": 3,
-          "marcadorRival": 0,
-          "equipo": "Cerros FC",
-          "institucionRival": "Universidad Central"
-        },
-        {
-          "escenario": "Estadio Universidad Central",
-          "fecha": "2026-11-12",
-          "estadisticasConjunto": [
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador01",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 0
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador02",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 1
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador03",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 1
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador04",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 0
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador05",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 1
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador06",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 0
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador07",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 0
-            }
-          ],
-          "tipo": "PartidoExterno",
-          "marcadorPropio": 0,
-          "marcadorRival": 1,
-          "equipo": "Cerros FC",
-          "institucionRival": "Universidad Central"
-        },
-        {
-          "escenario": "Estadio Universidad Central",
-          "fecha": "2026-11-19",
-          "estadisticasConjunto": [
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador01",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 0
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador02",
-              "tarjetasAmarillas": 0,
-              "goles": 2,
-              "asistencias": 1
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador03",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 0
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador04",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 0
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador05",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 0
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador06",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 1
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador07",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 0
-            }
-          ],
-          "tipo": "PartidoExterno",
-          "marcadorPropio": 2,
-          "marcadorRival": 1,
-          "equipo": "Cerros FC",
-          "institucionRival": "Universidad Central"
-        },
-        {
-          "escenario": "Estadio Universidad Central",
-          "fecha": "2026-11-26",
-          "estadisticasConjunto": [
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador01",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 0
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador02",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 1
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador03",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 1
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador04",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 1
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador05",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 1
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador06",
-              "tarjetasAmarillas": 0,
-              "goles": 1,
-              "asistencias": 0
-            },
-            {
-              "tarjetasRojas": 0,
-              "tipo": "EstadisticaFutbol",
-              "jugador": "jugador07",
-              "tarjetasAmarillas": 0,
-              "goles": 0,
-              "asistencias": 0
-            }
-          ],
-          "tipo": "PartidoExterno",
-          "marcadorPropio": 1,
-          "marcadorRival": 1,
-          "equipo": "Cerros FC",
-          "institucionRival": "Universidad Central"
-        }
-      ],
-      "formatoJuego": "GRUPOS y eliminación directa",
-      "nombre": "ASCUN 2026",
-      "anio": 2026
-    }
-  ],
+  "competencias": [],
   "solicitudes": [
     {
-      "estado": "PENDIENTE",
+      "estado": "RECHAZADA",
       "turnoActual": {
         "diaSemana": "Lunes",
         "horaFinal": "12:00",
@@ -1118,187 +800,157 @@
       }
     }
   ],
-  "disciplinas": [{
-    "maxInstalacionesSimultaneas": 2,
-    "instalaciones": [
-      {
-        "tipo": "CanchaTenis",
-        "techado": false,
-        "capacidadMaxima": 4,
-        "nombre": "Cancha Tenis 1",
-        "salon": 1
-      },
-      {
-        "tipo": "CanchaTenis",
+  "disciplinas": [
+    {
+      "maxInstalacionesSimultaneas": 2,
+      "instalaciones": [
+        {
+          "tipo": "CanchaTenis",
+          "techado": false,
+          "capacidadMaxima": 4,
+          "nombre": "Cancha Tenis 1",
+          "salon": 1
+        },
+        {
+          "tipo": "CanchaTenis",
+          "techado": true,
+          "capacidadMaxima": 4,
+          "nombre": "Cancha Tenis 2",
+          "salon": 1
+        }
+      ],
+      "nombre": "Tenis"
+    },
+    {
+      "maxInstalacionesSimultaneas": 2,
+      "instalaciones": [{
+        "tipo": "CanchaPadel",
         "techado": true,
         "capacidadMaxima": 4,
-        "nombre": "Cancha Tenis 2",
-        "salon": 1
-      }
-    ],
-    "nombre": "Tenis"
-  }],
+        "nombre": "Cancha Padel 1",
+        "salon": 2
+      }],
+      "nombre": "Padel"
+    },
+    {
+      "maxInstalacionesSimultaneas": 2,
+      "instalaciones": [{
+        "tipo": "MesaTenisDeMesa",
+        "techado": true,
+        "capacidadMaxima": 4,
+        "nombre": "Mesa 1",
+        "salon": 3
+      }],
+      "nombre": "TenisDeMesa"
+    }
+  ],
   "rankings": [
     {
-      "puntajeElo": 1024.2692181582631,
+      "puntajeElo": 1000,
       "jugador": "jugador01",
       "disciplina": "Tenis",
-      "historial": [
-        {
-          "fecha": "2026-10-18",
-          "puntaje": 985.3798061443156
-        },
-        {
-          "fecha": "2026-10-25",
-          "puntaje": 1000.1725774999501
-        },
-        {
-          "fecha": "2026-11-01",
-          "puntaje": 1019.0645595020799
-        },
-        {
-          "fecha": "2026-11-08",
-          "puntaje": 1003.2859407346434
-        },
-        {
-          "fecha": "2026-11-26",
-          "puntaje": 1024.2692181582631
-        }
-      ]
+      "historial": []
     },
     {
-      "puntajeElo": 968.0619261553971,
+      "puntajeElo": 1000,
       "jugador": "jugador02",
       "disciplina": "Tenis",
-      "historial": [
-        {
-          "fecha": "2026-10-08",
-          "puntaje": 984
-        },
-        {
-          "fecha": "2026-10-11",
-          "puntaje": 973.1519709198834
-        },
-        {
-          "fecha": "2026-10-15",
-          "puntaje": 959.1152521914001
-        },
-        {
-          "fecha": "2026-10-25",
-          "puntaje": 944.3224808357656
-        },
-        {
-          "fecha": "2026-10-29",
-          "puntaje": 934.734969835576
-        },
-        {
-          "fecha": "2026-11-05",
-          "puntaje": 955.6396642987884
-        },
-        {
-          "fecha": "2026-11-15",
-          "puntaje": 978.4890181574146
-        },
-        {
-          "fecha": "2026-11-22",
-          "puntaje": 968.0619261553971
-        }
-      ]
+      "historial": []
     },
     {
-      "puntajeElo": 1001.0928468099227,
+      "puntajeElo": 1000,
       "jugador": "jugador03",
       "disciplina": "Tenis",
-      "historial": [
-        {
-          "fecha": "2026-10-08",
-          "puntaje": 1016
-        },
-        {
-          "fecha": "2026-10-15",
-          "puntaje": 1030.0367187284833
-        },
-        {
-          "fecha": "2026-10-18",
-          "puntaje": 1044.6569125841677
-        },
-        {
-          "fecha": "2026-10-22",
-          "puntaje": 1063.668775159475
-        },
-        {
-          "fecha": "2026-11-01",
-          "puntaje": 1044.776793157345
-        },
-        {
-          "fecha": "2026-11-05",
-          "puntaje": 1023.8720986941327
-        },
-        {
-          "fecha": "2026-11-08",
-          "puntaje": 1039.650717461569
-        },
-        {
-          "fecha": "2026-11-12",
-          "puntaje": 1026.4658658271076
-        },
-        {
-          "fecha": "2026-11-19",
-          "puntaje": 1013.437828612588
-        },
-        {
-          "fecha": "2026-11-29",
-          "puntaje": 1001.0928468099227
-        }
-      ]
+      "historial": []
     },
     {
-      "puntajeElo": 1106.5760088764164,
+      "puntajeElo": 1100,
       "jugador": "ana",
       "disciplina": "Tenis",
-      "historial": [
-        {
-          "fecha": "2026-10-11",
-          "puntaje": 1110.8480290801165
-        },
-        {
-          "fecha": "2026-10-22",
-          "puntaje": 1091.8361665048092
-        },
-        {
-          "fecha": "2026-10-29",
-          "puntaje": 1101.4236775049988
-        },
-        {
-          "fecha": "2026-11-12",
-          "puntaje": 1114.6085291394602
-        },
-        {
-          "fecha": "2026-11-15",
-          "puntaje": 1091.759175280834
-        },
-        {
-          "fecha": "2026-11-19",
-          "puntaje": 1104.7872124953535
-        },
-        {
-          "fecha": "2026-11-22",
-          "puntaje": 1115.214304497371
-        },
-        {
-          "fecha": "2026-11-26",
-          "puntaje": 1094.2310270737512
-        },
-        {
-          "fecha": "2026-11-29",
-          "puntaje": 1106.5760088764164
-        }
-      ]
+      "historial": []
     },
     {
       "puntajeElo": 1000,
       "jugador": "carla",
       "disciplina": "Tenis",
+      "historial": []
+    },
+    {
+      "puntajeElo": 1000,
+      "jugador": "jugador04",
+      "disciplina": "Tenis",
+      "historial": []
+    },
+    {
+      "puntajeElo": 1000,
+      "jugador": "jugador05",
+      "disciplina": "Tenis",
+      "historial": []
+    },
+    {
+      "puntajeElo": 1000,
+      "jugador": "jugador06",
+      "disciplina": "Tenis",
+      "historial": []
+    },
+    {
+      "puntajeElo": 1000,
+      "jugador": "ana",
+      "disciplina": "Padel",
+      "historial": []
+    },
+    {
+      "puntajeElo": 1000,
+      "jugador": "ana",
+      "disciplina": "TenisDeMesa",
+      "historial": []
+    },
+    {
+      "puntajeElo": 1000,
+      "jugador": "jugador01",
+      "disciplina": "Padel",
+      "historial": []
+    },
+    {
+      "puntajeElo": 1000,
+      "jugador": "jugador01",
+      "disciplina": "TenisDeMesa",
+      "historial": []
+    },
+    {
+      "puntajeElo": 1000,
+      "jugador": "jugador02",
+      "disciplina": "Padel",
+      "historial": []
+    },
+    {
+      "puntajeElo": 1000,
+      "jugador": "jugador02",
+      "disciplina": "TenisDeMesa",
+      "historial": []
+    },
+    {
+      "puntajeElo": 1000,
+      "jugador": "jugador03",
+      "disciplina": "Padel",
+      "historial": []
+    },
+    {
+      "puntajeElo": 1000,
+      "jugador": "jugador03",
+      "disciplina": "TenisDeMesa",
+      "historial": []
+    },
+    {
+      "puntajeElo": 1000,
+      "jugador": "jugador04",
+      "disciplina": "Padel",
+      "historial": []
+    },
+    {
+      "puntajeElo": 1000,
+      "jugador": "jugador04",
+      "disciplina": "TenisDeMesa",
       "historial": []
     }
   ],
@@ -1307,7 +959,7 @@
       "precio": 15000,
       "tipo": "Articulo",
       "categoria": "Equipamiento",
-      "cantidad": 21,
+      "cantidad": 18,
       "nombre": "Pelotas de tenis (x3)"
     },
     {
@@ -1321,1445 +973,23 @@
   "historial": {
     "sesiones": [],
     "reservas": [],
-    "partidosPractica": [
-      {
-        "fecha": "2026-10-08",
-        "estadisticas": [
-          {
-            "setsGanados": 2,
-            "tipo": "EstadisticaRaqueta",
-            "gamesGanados": 15,
-            "jugador": "jugador03",
-            "erroresNoForzados": 1,
-            "aces": 0
-          },
-          {
-            "setsGanados": 0,
-            "tipo": "EstadisticaRaqueta",
-            "gamesGanados": 3,
-            "jugador": "jugador02",
-            "erroresNoForzados": 0,
-            "aces": 0
-          }
-        ],
-        "disciplina": "Tenis",
-        "instalacion": "Cancha Tenis 1",
-        "finalizado": true,
-        "jugadores": [
-          "jugador03",
-          "jugador02"
-        ]
-      },
-      {
-        "fecha": "2026-10-11",
-        "estadisticas": [
-          {
-            "setsGanados": 0,
-            "tipo": "EstadisticaRaqueta",
-            "gamesGanados": 3,
-            "jugador": "jugador02",
-            "erroresNoForzados": 0,
-            "aces": 4
-          },
-          {
-            "setsGanados": 2,
-            "tipo": "EstadisticaRaqueta",
-            "gamesGanados": 15,
-            "jugador": "ana",
-            "erroresNoForzados": 3,
-            "aces": 1
-          }
-        ],
-        "disciplina": "Tenis",
-        "instalacion": "Cancha Tenis 1",
-        "finalizado": true,
-        "jugadores": [
-          "jugador02",
-          "ana"
-        ]
-      },
-      {
-        "fecha": "2026-10-15",
-        "estadisticas": [
-          {
-            "setsGanados": 2,
-            "tipo": "EstadisticaRaqueta",
-            "gamesGanados": 15,
-            "jugador": "jugador03",
-            "erroresNoForzados": 2,
-            "aces": 5
-          },
-          {
-            "setsGanados": 1,
-            "tipo": "EstadisticaRaqueta",
-            "gamesGanados": 9,
-            "jugador": "jugador02",
-            "erroresNoForzados": 4,
-            "aces": 4
-          }
-        ],
-        "disciplina": "Tenis",
-        "instalacion": "Cancha Tenis 1",
-        "finalizado": true,
-        "jugadores": [
-          "jugador03",
-          "jugador02"
-        ]
-      },
-      {
-        "fecha": "2026-10-18",
-        "estadisticas": [
-          {
-            "setsGanados": 2,
-            "tipo": "EstadisticaRaqueta",
-            "gamesGanados": 15,
-            "jugador": "jugador03",
-            "erroresNoForzados": 9,
-            "aces": 3
-          },
-          {
-            "setsGanados": 0,
-            "tipo": "EstadisticaRaqueta",
-            "gamesGanados": 3,
-            "jugador": "jugador01",
-            "erroresNoForzados": 7,
-            "aces": 5
-          }
-        ],
-        "disciplina": "Tenis",
-        "instalacion": "Cancha Tenis 1",
-        "finalizado": true,
-        "jugadores": [
-          "jugador03",
-          "jugador01"
-        ]
-      },
-      {
-        "fecha": "2026-10-22",
-        "estadisticas": [
-          {
-            "setsGanados": 2,
-            "tipo": "EstadisticaRaqueta",
-            "gamesGanados": 15,
-            "jugador": "jugador03",
-            "erroresNoForzados": 1,
-            "aces": 5
-          },
-          {
-            "setsGanados": 0,
-            "tipo": "EstadisticaRaqueta",
-            "gamesGanados": 3,
-            "jugador": "ana",
-            "erroresNoForzados": 4,
-            "aces": 4
-          }
-        ],
-        "disciplina": "Tenis",
-        "instalacion": "Cancha Tenis 1",
-        "finalizado": true,
-        "jugadores": [
-          "jugador03",
-          "ana"
-        ]
-      },
-      {
-        "fecha": "2026-10-25",
-        "estadisticas": [
-          {
-            "setsGanados": 2,
-            "tipo": "EstadisticaRaqueta",
-            "gamesGanados": 15,
-            "jugador": "jugador01",
-            "erroresNoForzados": 0,
-            "aces": 2
-          },
-          {
-            "setsGanados": 0,
-            "tipo": "EstadisticaRaqueta",
-            "gamesGanados": 3,
-            "jugador": "jugador02",
-            "erroresNoForzados": 0,
-            "aces": 4
-          }
-        ],
-        "disciplina": "Tenis",
-        "instalacion": "Cancha Tenis 1",
-        "finalizado": true,
-        "jugadores": [
-          "jugador01",
-          "jugador02"
-        ]
-      },
-      {
-        "fecha": "2026-10-29",
-        "estadisticas": [
-          {
-            "setsGanados": 2,
-            "tipo": "EstadisticaRaqueta",
-            "gamesGanados": 15,
-            "jugador": "ana",
-            "erroresNoForzados": 8,
-            "aces": 2
-          },
-          {
-            "setsGanados": 1,
-            "tipo": "EstadisticaRaqueta",
-            "gamesGanados": 9,
-            "jugador": "jugador02",
-            "erroresNoForzados": 8,
-            "aces": 5
-          }
-        ],
-        "disciplina": "Tenis",
-        "instalacion": "Cancha Tenis 1",
-        "finalizado": true,
-        "jugadores": [
-          "ana",
-          "jugador02"
-        ]
-      },
-      {
-        "fecha": "2026-11-01",
-        "estadisticas": [
-          {
-            "setsGanados": 0,
-            "tipo": "EstadisticaRaqueta",
-            "gamesGanados": 3,
-            "jugador": "jugador03",
-            "erroresNoForzados": 8,
-            "aces": 3
-          },
-          {
-            "setsGanados": 2,
-            "tipo": "EstadisticaRaqueta",
-            "gamesGanados": 15,
-            "jugador": "jugador01",
-            "erroresNoForzados": 1,
-            "aces": 5
-          }
-        ],
-        "disciplina": "Tenis",
-        "instalacion": "Cancha Tenis 1",
-        "finalizado": true,
-        "jugadores": [
-          "jugador03",
-          "jugador01"
-        ]
-      },
-      {
-        "fecha": "2026-11-05",
-        "estadisticas": [
-          {
-            "setsGanados": 2,
-            "tipo": "EstadisticaRaqueta",
-            "gamesGanados": 15,
-            "jugador": "jugador02",
-            "erroresNoForzados": 4,
-            "aces": 5
-          },
-          {
-            "setsGanados": 1,
-            "tipo": "EstadisticaRaqueta",
-            "gamesGanados": 9,
-            "jugador": "jugador03",
-            "erroresNoForzados": 2,
-            "aces": 5
-          }
-        ],
-        "disciplina": "Tenis",
-        "instalacion": "Cancha Tenis 1",
-        "finalizado": true,
-        "jugadores": [
-          "jugador02",
-          "jugador03"
-        ]
-      },
-      {
-        "fecha": "2026-11-08",
-        "estadisticas": [
-          {
-            "setsGanados": 0,
-            "tipo": "EstadisticaRaqueta",
-            "gamesGanados": 3,
-            "jugador": "jugador01",
-            "erroresNoForzados": 9,
-            "aces": 1
-          },
-          {
-            "setsGanados": 2,
-            "tipo": "EstadisticaRaqueta",
-            "gamesGanados": 15,
-            "jugador": "jugador03",
-            "erroresNoForzados": 8,
-            "aces": 3
-          }
-        ],
-        "disciplina": "Tenis",
-        "instalacion": "Cancha Tenis 1",
-        "finalizado": true,
-        "jugadores": [
-          "jugador01",
-          "jugador03"
-        ]
-      },
-      {
-        "fecha": "2026-11-12",
-        "estadisticas": [
-          {
-            "setsGanados": 0,
-            "tipo": "EstadisticaRaqueta",
-            "gamesGanados": 3,
-            "jugador": "jugador03",
-            "erroresNoForzados": 8,
-            "aces": 2
-          },
-          {
-            "setsGanados": 2,
-            "tipo": "EstadisticaRaqueta",
-            "gamesGanados": 15,
-            "jugador": "ana",
-            "erroresNoForzados": 6,
-            "aces": 5
-          }
-        ],
-        "disciplina": "Tenis",
-        "instalacion": "Cancha Tenis 1",
-        "finalizado": true,
-        "jugadores": [
-          "jugador03",
-          "ana"
-        ]
-      },
-      {
-        "fecha": "2026-11-15",
-        "estadisticas": [
-          {
-            "setsGanados": 0,
-            "tipo": "EstadisticaRaqueta",
-            "gamesGanados": 3,
-            "jugador": "ana",
-            "erroresNoForzados": 6,
-            "aces": 0
-          },
-          {
-            "setsGanados": 2,
-            "tipo": "EstadisticaRaqueta",
-            "gamesGanados": 15,
-            "jugador": "jugador02",
-            "erroresNoForzados": 4,
-            "aces": 2
-          }
-        ],
-        "disciplina": "Tenis",
-        "instalacion": "Cancha Tenis 1",
-        "finalizado": true,
-        "jugadores": [
-          "ana",
-          "jugador02"
-        ]
-      },
-      {
-        "fecha": "2026-11-19",
-        "estadisticas": [
-          {
-            "setsGanados": 1,
-            "tipo": "EstadisticaRaqueta",
-            "gamesGanados": 9,
-            "jugador": "jugador03",
-            "erroresNoForzados": 6,
-            "aces": 0
-          },
-          {
-            "setsGanados": 2,
-            "tipo": "EstadisticaRaqueta",
-            "gamesGanados": 15,
-            "jugador": "ana",
-            "erroresNoForzados": 7,
-            "aces": 4
-          }
-        ],
-        "disciplina": "Tenis",
-        "instalacion": "Cancha Tenis 1",
-        "finalizado": true,
-        "jugadores": [
-          "jugador03",
-          "ana"
-        ]
-      },
-      {
-        "fecha": "2026-11-22",
-        "estadisticas": [
-          {
-            "setsGanados": 0,
-            "tipo": "EstadisticaRaqueta",
-            "gamesGanados": 3,
-            "jugador": "jugador02",
-            "erroresNoForzados": 7,
-            "aces": 0
-          },
-          {
-            "setsGanados": 2,
-            "tipo": "EstadisticaRaqueta",
-            "gamesGanados": 15,
-            "jugador": "ana",
-            "erroresNoForzados": 4,
-            "aces": 1
-          }
-        ],
-        "disciplina": "Tenis",
-        "instalacion": "Cancha Tenis 1",
-        "finalizado": true,
-        "jugadores": [
-          "jugador02",
-          "ana"
-        ]
-      },
-      {
-        "fecha": "2026-11-26",
-        "estadisticas": [
-          {
-            "setsGanados": 1,
-            "tipo": "EstadisticaRaqueta",
-            "gamesGanados": 9,
-            "jugador": "ana",
-            "erroresNoForzados": 4,
-            "aces": 5
-          },
-          {
-            "setsGanados": 2,
-            "tipo": "EstadisticaRaqueta",
-            "gamesGanados": 15,
-            "jugador": "jugador01",
-            "erroresNoForzados": 2,
-            "aces": 0
-          }
-        ],
-        "disciplina": "Tenis",
-        "instalacion": "Cancha Tenis 1",
-        "finalizado": true,
-        "jugadores": [
-          "ana",
-          "jugador01"
-        ]
-      },
-      {
-        "fecha": "2026-11-29",
-        "estadisticas": [
-          {
-            "setsGanados": 1,
-            "tipo": "EstadisticaRaqueta",
-            "gamesGanados": 9,
-            "jugador": "jugador03",
-            "erroresNoForzados": 2,
-            "aces": 5
-          },
-          {
-            "setsGanados": 2,
-            "tipo": "EstadisticaRaqueta",
-            "gamesGanados": 15,
-            "jugador": "ana",
-            "erroresNoForzados": 6,
-            "aces": 0
-          }
-        ],
-        "disciplina": "Tenis",
-        "instalacion": "Cancha Tenis 1",
-        "finalizado": true,
-        "jugadores": [
-          "jugador03",
-          "ana"
-        ]
-      }
-    ],
-    "partidos": [
-      {
-        "fecha": "2026-12-03",
-        "estadisticasConjunto": [
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador01",
-            "tarjetasAmarillas": 0,
-            "goles": 1,
-            "asistencias": 1
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador02",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador03",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 1
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador04",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador05",
-            "tarjetasAmarillas": 0,
-            "goles": 1,
-            "asistencias": 1
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador06",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 1
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador07",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 1
-          }
-        ],
-        "tipo": "PartidoInterno",
-        "equipoLocal": "Cerros FC",
-        "marcadorVisitante": 1,
-        "equipoVisitante": "Andes FC",
-        "marcadorLocal": 2
-      },
-      {
-        "fecha": "2026-12-03",
-        "estadisticasConjunto": [
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador01",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador02",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador03",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 1
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador04",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 1
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador05",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 1
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador06",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 1
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador07",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          }
-        ],
-        "tipo": "PartidoInterno",
-        "equipoLocal": "Cerros FC",
-        "marcadorVisitante": 0,
-        "equipoVisitante": "Andes FC",
-        "marcadorLocal": 0
-      },
-      {
-        "fecha": "2026-12-03",
-        "estadisticasConjunto": [
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador01",
-            "tarjetasAmarillas": 0,
-            "goles": 1,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador02",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 1
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador03",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador04",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador05",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 1
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador06",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador07",
-            "tarjetasAmarillas": 0,
-            "goles": 2,
-            "asistencias": 0
-          }
-        ],
-        "tipo": "PartidoInterno",
-        "equipoLocal": "Cerros FC",
-        "marcadorVisitante": 1,
-        "equipoVisitante": "Andes FC",
-        "marcadorLocal": 3
-      },
-      {
-        "fecha": "2026-12-03",
-        "estadisticasConjunto": [
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador01",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador02",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador03",
-            "tarjetasAmarillas": 0,
-            "goles": 1,
-            "asistencias": 1
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador04",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 1
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador05",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador06",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 1
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador07",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          }
-        ],
-        "tipo": "PartidoInterno",
-        "equipoLocal": "Cerros FC",
-        "marcadorVisitante": 2,
-        "equipoVisitante": "Andes FC",
-        "marcadorLocal": 1
-      },
-      {
-        "fecha": "2026-12-03",
-        "estadisticasConjunto": [
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador01",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 1
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador02",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 1
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador03",
-            "tarjetasAmarillas": 0,
-            "goles": 1,
-            "asistencias": 1
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador04",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 1
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador05",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador06",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador07",
-            "tarjetasAmarillas": 0,
-            "goles": 1,
-            "asistencias": 0
-          }
-        ],
-        "tipo": "PartidoInterno",
-        "equipoLocal": "Cerros FC",
-        "marcadorVisitante": 2,
-        "equipoVisitante": "Andes FC",
-        "marcadorLocal": 2
-      },
-      {
-        "fecha": "2026-12-03",
-        "estadisticasConjunto": [
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador01",
-            "tarjetasAmarillas": 0,
-            "goles": 1,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador02",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 1
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador03",
-            "tarjetasAmarillas": 0,
-            "goles": 1,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador04",
-            "tarjetasAmarillas": 0,
-            "goles": 2,
-            "asistencias": 1
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador05",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador06",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador07",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          }
-        ],
-        "tipo": "PartidoInterno",
-        "equipoLocal": "Cerros FC",
-        "marcadorVisitante": 0,
-        "equipoVisitante": "Andes FC",
-        "marcadorLocal": 4
-      },
-      {
-        "fecha": "2026-12-03",
-        "estadisticasConjunto": [
-          {
-            "tipo": "EstadisticaBaloncesto",
-            "jugador": "jugador01",
-            "rebotes": 5,
-            "puntos": 16
-          },
-          {
-            "tipo": "EstadisticaBaloncesto",
-            "jugador": "jugador02",
-            "rebotes": 2,
-            "puntos": 16
-          },
-          {
-            "tipo": "EstadisticaBaloncesto",
-            "jugador": "jugador03",
-            "rebotes": 3,
-            "puntos": 12
-          },
-          {
-            "tipo": "EstadisticaBaloncesto",
-            "jugador": "jugador04",
-            "rebotes": 4,
-            "puntos": 12
-          },
-          {
-            "tipo": "EstadisticaBaloncesto",
-            "jugador": "jugador06",
-            "rebotes": 6,
-            "puntos": 22
-          }
-        ],
-        "tipo": "PartidoInterno",
-        "equipoLocal": "Basket Seneca",
-        "marcadorVisitante": 70,
-        "equipoVisitante": "Basket Andes",
-        "marcadorLocal": 78
-      },
-      {
-        "fecha": "2026-12-03",
-        "estadisticasConjunto": [
-          {
-            "tipo": "EstadisticaBaloncesto",
-            "jugador": "jugador01",
-            "rebotes": 3,
-            "puntos": 20
-          },
-          {
-            "tipo": "EstadisticaBaloncesto",
-            "jugador": "jugador02",
-            "rebotes": 5,
-            "puntos": 12
-          },
-          {
-            "tipo": "EstadisticaBaloncesto",
-            "jugador": "jugador03",
-            "rebotes": 5,
-            "puntos": 8
-          },
-          {
-            "tipo": "EstadisticaBaloncesto",
-            "jugador": "jugador04",
-            "rebotes": 7,
-            "puntos": 8
-          },
-          {
-            "tipo": "EstadisticaBaloncesto",
-            "jugador": "jugador06",
-            "rebotes": 1,
-            "puntos": 16
-          }
-        ],
-        "tipo": "PartidoInterno",
-        "equipoLocal": "Basket Seneca",
-        "marcadorVisitante": 72,
-        "equipoVisitante": "Basket Andes",
-        "marcadorLocal": 65
-      },
-      {
-        "fecha": "2026-12-03",
-        "estadisticasConjunto": [
-          {
-            "tipo": "EstadisticaBaloncesto",
-            "jugador": "jugador01",
-            "rebotes": 5,
-            "puntos": 16
-          },
-          {
-            "tipo": "EstadisticaBaloncesto",
-            "jugador": "jugador02",
-            "rebotes": 5,
-            "puntos": 14
-          },
-          {
-            "tipo": "EstadisticaBaloncesto",
-            "jugador": "jugador03",
-            "rebotes": 1,
-            "puntos": 20
-          },
-          {
-            "tipo": "EstadisticaBaloncesto",
-            "jugador": "jugador04",
-            "rebotes": 1,
-            "puntos": 8
-          },
-          {
-            "tipo": "EstadisticaBaloncesto",
-            "jugador": "jugador06",
-            "rebotes": 2,
-            "puntos": 22
-          }
-        ],
-        "tipo": "PartidoInterno",
-        "equipoLocal": "Basket Seneca",
-        "marcadorVisitante": 79,
-        "equipoVisitante": "Basket Andes",
-        "marcadorLocal": 81
-      },
-      {
-        "escenario": "Estadio Universidad del Norte",
-        "fecha": "2026-11-12",
-        "estadisticasConjunto": [
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador01",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador02",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 1
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador03",
-            "tarjetasAmarillas": 0,
-            "goles": 1,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador04",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador05",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador06",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador07",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 1
-          }
-        ],
-        "tipo": "PartidoExterno",
-        "marcadorPropio": 1,
-        "marcadorRival": 0,
-        "equipo": "Cerros FC",
-        "institucionRival": "Universidad del Norte"
-      },
-      {
-        "escenario": "Estadio Universidad del Norte",
-        "fecha": "2026-11-19",
-        "estadisticasConjunto": [
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador01",
-            "tarjetasAmarillas": 0,
-            "goles": 1,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador02",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador03",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 1
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador04",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 1
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador05",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador06",
-            "tarjetasAmarillas": 0,
-            "goles": 1,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador07",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 1
-          }
-        ],
-        "tipo": "PartidoExterno",
-        "marcadorPropio": 2,
-        "marcadorRival": 3,
-        "equipo": "Cerros FC",
-        "institucionRival": "Universidad del Norte"
-      },
-      {
-        "escenario": "Estadio Universidad del Norte",
-        "fecha": "2026-11-26",
-        "estadisticasConjunto": [
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador01",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador02",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 1
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador03",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 1
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador04",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador05",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 1
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador06",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 1
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador07",
-            "tarjetasAmarillas": 0,
-            "goles": 1,
-            "asistencias": 0
-          }
-        ],
-        "tipo": "PartidoExterno",
-        "marcadorPropio": 1,
-        "marcadorRival": 1,
-        "equipo": "Cerros FC",
-        "institucionRival": "Universidad del Norte"
-      },
-      {
-        "escenario": "Estadio Universidad Central",
-        "fecha": "2026-11-05",
-        "estadisticasConjunto": [
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador01",
-            "tarjetasAmarillas": 0,
-            "goles": 1,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador02",
-            "tarjetasAmarillas": 0,
-            "goles": 1,
-            "asistencias": 1
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador03",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador04",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador05",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador06",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador07",
-            "tarjetasAmarillas": 0,
-            "goles": 1,
-            "asistencias": 0
-          }
-        ],
-        "tipo": "PartidoExterno",
-        "marcadorPropio": 3,
-        "marcadorRival": 0,
-        "equipo": "Cerros FC",
-        "institucionRival": "Universidad Central"
-      },
-      {
-        "escenario": "Estadio Universidad Central",
-        "fecha": "2026-11-12",
-        "estadisticasConjunto": [
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador01",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador02",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 1
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador03",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 1
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador04",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador05",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 1
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador06",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador07",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          }
-        ],
-        "tipo": "PartidoExterno",
-        "marcadorPropio": 0,
-        "marcadorRival": 1,
-        "equipo": "Cerros FC",
-        "institucionRival": "Universidad Central"
-      },
-      {
-        "escenario": "Estadio Universidad Central",
-        "fecha": "2026-11-19",
-        "estadisticasConjunto": [
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador01",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador02",
-            "tarjetasAmarillas": 0,
-            "goles": 2,
-            "asistencias": 1
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador03",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador04",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador05",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador06",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 1
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador07",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          }
-        ],
-        "tipo": "PartidoExterno",
-        "marcadorPropio": 2,
-        "marcadorRival": 1,
-        "equipo": "Cerros FC",
-        "institucionRival": "Universidad Central"
-      },
-      {
-        "escenario": "Estadio Universidad Central",
-        "fecha": "2026-11-26",
-        "estadisticasConjunto": [
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador01",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador02",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 1
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador03",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 1
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador04",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 1
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador05",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 1
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador06",
-            "tarjetasAmarillas": 0,
-            "goles": 1,
-            "asistencias": 0
-          },
-          {
-            "tarjetasRojas": 0,
-            "tipo": "EstadisticaFutbol",
-            "jugador": "jugador07",
-            "tarjetasAmarillas": 0,
-            "goles": 0,
-            "asistencias": 0
-          }
-        ],
-        "tipo": "PartidoExterno",
-        "marcadorPropio": 1,
-        "marcadorRival": 1,
-        "equipo": "Cerros FC",
-        "institucionRival": "Universidad Central"
-      }
-    ]
+    "partidosPractica": [],
+    "partidos": []
   },
-  "ventas": [],
+  "ventas": [{
+    "lineas": [{
+      "cantidad": 3,
+      "producto": "Pelotas de tenis (x3)"
+    }],
+    "fecha": "2026-12-04",
+    "rubro": "TIENDA",
+    "total": 40162.5,
+    "propina": 0,
+    "comprador": "ana",
+    "puntosRedimidos": 0,
+    "puntosGenerados": 803,
+    "tasaImpuestos": 0.19
+  }],
   "sugerencias": [],
   "equipos": [
     {
@@ -2851,80 +1081,7 @@
         "minimoJugadores": 7,
         "nombre": "Futbol"
       },
-      "inscripciones": [
-        {
-          "posicion": "Posicion 1",
-          "numeroCamiseta": 1,
-          "controlSanciones": {
-            "amarillasAcumuladas": 0,
-            "estado": "HABILITADO"
-          },
-          "jugador": "andes1"
-        },
-        {
-          "posicion": "Posicion 2",
-          "numeroCamiseta": 2,
-          "controlSanciones": {
-            "amarillasAcumuladas": 0,
-            "estado": "HABILITADO"
-          },
-          "jugador": "andes2"
-        },
-        {
-          "posicion": "Posicion 3",
-          "numeroCamiseta": 3,
-          "controlSanciones": {
-            "amarillasAcumuladas": 0,
-            "estado": "HABILITADO"
-          },
-          "jugador": "andes3"
-        },
-        {
-          "posicion": "Posicion 4",
-          "numeroCamiseta": 4,
-          "controlSanciones": {
-            "amarillasAcumuladas": 0,
-            "estado": "HABILITADO"
-          },
-          "jugador": "andes4"
-        },
-        {
-          "posicion": "Posicion 5",
-          "numeroCamiseta": 5,
-          "controlSanciones": {
-            "amarillasAcumuladas": 0,
-            "estado": "HABILITADO"
-          },
-          "jugador": "andes5"
-        },
-        {
-          "posicion": "Posicion 6",
-          "numeroCamiseta": 6,
-          "controlSanciones": {
-            "amarillasAcumuladas": 0,
-            "estado": "HABILITADO"
-          },
-          "jugador": "andes6"
-        },
-        {
-          "posicion": "Posicion 7",
-          "numeroCamiseta": 7,
-          "controlSanciones": {
-            "amarillasAcumuladas": 0,
-            "estado": "HABILITADO"
-          },
-          "jugador": "andes7"
-        },
-        {
-          "posicion": "Posicion 8",
-          "numeroCamiseta": 8,
-          "controlSanciones": {
-            "amarillasAcumuladas": 0,
-            "estado": "HABILITADO"
-          },
-          "jugador": "andes8"
-        }
-      ],
+      "inscripciones": [],
       "categoria": "MAYORES",
       "nombre": "Andes FC"
     },
@@ -2989,84 +1146,10 @@
             "estado": "SUSPENDIDO"
           },
           "jugador": "jugador05"
-        },
-        {
-          "posicion": "Posicion 6",
-          "numeroCamiseta": 6,
-          "controlSanciones": {
-            "amarillasAcumuladas": 0,
-            "estado": "HABILITADO"
-          },
-          "jugador": "jugador06"
         }
       ],
       "categoria": "MAYORES",
       "nombre": "Basket Seneca"
-    },
-    {
-      "cupoMaximo": 8,
-      "deporte": {
-        "minimoJugadores": 5,
-        "nombre": "Baloncesto"
-      },
-      "inscripciones": [
-        {
-          "posicion": "Posicion 1",
-          "numeroCamiseta": 1,
-          "controlSanciones": {
-            "amarillasAcumuladas": 0,
-            "estado": "HABILITADO"
-          },
-          "jugador": "basket1"
-        },
-        {
-          "posicion": "Posicion 2",
-          "numeroCamiseta": 2,
-          "controlSanciones": {
-            "amarillasAcumuladas": 0,
-            "estado": "HABILITADO"
-          },
-          "jugador": "basket2"
-        },
-        {
-          "posicion": "Posicion 3",
-          "numeroCamiseta": 3,
-          "controlSanciones": {
-            "amarillasAcumuladas": 0,
-            "estado": "HABILITADO"
-          },
-          "jugador": "basket3"
-        },
-        {
-          "posicion": "Posicion 4",
-          "numeroCamiseta": 4,
-          "controlSanciones": {
-            "amarillasAcumuladas": 0,
-            "estado": "HABILITADO"
-          },
-          "jugador": "basket4"
-        },
-        {
-          "posicion": "Posicion 5",
-          "numeroCamiseta": 5,
-          "controlSanciones": {
-            "amarillasAcumuladas": 0,
-            "estado": "HABILITADO"
-          },
-          "jugador": "basket5"
-        },
-        {
-          "posicion": "Posicion 6",
-          "numeroCamiseta": 6,
-          "controlSanciones": {
-            "amarillasAcumuladas": 0,
-            "estado": "HABILITADO"
-          },
-          "jugador": "basket6"
-        }
-      ],
-      "categoria": "MAYORES",
-      "nombre": "Basket Andes"
     }
   ]
 }

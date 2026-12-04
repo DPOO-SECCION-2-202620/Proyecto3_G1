@@ -11,7 +11,6 @@ import org.jfree.data.general.Dataset;
 import InterfazGrafica.principal.Tema;
 import NucleoSistema.ClubSeneca;
 
-// Base de las cuatro gráficas: cada una arma sus datos desde el club y construye su JFreeChart.
 public abstract class GraficaBase {
 
 	protected static final String SIN_DATOS = "No hay datos para los filtros elegidos.";

@@ -98,7 +98,7 @@ public class PanelCrearTorneo extends PanelBase implements ActionListener, Chang
 
 		JPanel fechas = new JPanel(new GridLayout(1, 2, 16, 0));
 		fechas.add(conTitulo(selectorInicio, "Fecha de inicio"));
-		fechas.add(conTitulo(selectorLimite, "Límite cupos preferenciales"));
+		fechas.add(conTitulo(selectorLimite, "Fecha Limite Cupos Preferenciales"));
 
 		comboTipo.setActionCommand(TIPO);
 		comboTipo.addActionListener(this);

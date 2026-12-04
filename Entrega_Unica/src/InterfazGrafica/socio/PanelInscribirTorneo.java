@@ -82,6 +82,7 @@ public class PanelInscribirTorneo extends PanelTorneo implements ActionListener 
 		Torneo torneo = listaTorneos.getSeleccionado();
 		boolean dobles = torneo != null && ((TorneoIndividual) torneo).esDobles();
 		campoCompanero.setEnabled(dobles);
+		campoCompanero.setToolTipText(dobles ? null : "Se habilita al elegir un torneo de dobles.");
 		if (!dobles) {
 			campoCompanero.setText("");
 		}

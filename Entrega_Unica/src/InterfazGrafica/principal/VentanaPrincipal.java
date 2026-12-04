@@ -16,7 +16,6 @@ import javax.swing.JScrollPane;
 import NucleoSistema.ClubSeneca;
 import Usuarios.Usuario;
 
-// Ventana base de cada rol: encabezado, pantalla de inicio con las opciones, pantalla actual y barra de mensajes.
 @SuppressWarnings("serial")
 public abstract class VentanaPrincipal extends JFrame {
 

@@ -121,9 +121,6 @@ public class ClasificacionPreferencialTest
     {
     }
 
-    // ---------------------------------------------------------------------
-    // Métodos auxiliares
-    // ---------------------------------------------------------------------
 
     private TorneoIndividual crearTorneoIndividual(int cupos, Modalidad modalidad) throws ReglaNegocioException
     {
@@ -180,9 +177,6 @@ public class ClasificacionPreferencialTest
         return clasificacion.esElegible(torneo, inscripcion, rankings, partidos, equipos);
     }
 
-    // ---------------------------------------------------------------------
-    // Torneos individuales
-    // ---------------------------------------------------------------------
 
     @Test
     void testLosMejoresDelNivelSonElegibles()
@@ -312,9 +306,6 @@ public class ClasificacionPreferencialTest
         assertFalse(esElegible(torneoDobles, pareja(jugador3, jugadorBajoElMinimo)), "Si ningún integrante es de élite la pareja no es elegible.");
     }
 
-    // ---------------------------------------------------------------------
-    // Torneos de conjunto
-    // ---------------------------------------------------------------------
 
     @Test
     void testLosEquiposConMasVictoriasSonElegibles()
@@ -449,9 +440,6 @@ public class ClasificacionPreferencialTest
         assertFalse(esElegible(torneoConjunto, sencillos(jugador1)), "En un torneo de conjunto solo pueden ser elegibles los equipos.");
     }
 
-    // ---------------------------------------------------------------------
-    // Otros casos
-    // ---------------------------------------------------------------------
 
     @Test
     void testTorneoDeOtroTipoNadieEsElegible() throws Exception

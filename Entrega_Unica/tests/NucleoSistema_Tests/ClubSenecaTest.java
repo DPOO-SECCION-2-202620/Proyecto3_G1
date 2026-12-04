@@ -2654,7 +2654,6 @@ public class ClubSenecaTest
         return new InscripcionTorneoIndividual(socio, null);
     }
 
-    // ----------------------- inscribirEnTorneo -----------------------
 
     @Test
     void testInscribirEnTorneoIndividual() throws Exception
@@ -2853,7 +2852,6 @@ public class ClubSenecaTest
         assertFalse(deAna.esPreferencial(), "Después del límite ya no hay cupo preferencial.");
     }
 
-    // ----------------------- retirar -----------------------
 
     @Test
     void testRetirarJugadorDeTorneo() throws Exception
@@ -2895,7 +2893,6 @@ public class ClubSenecaTest
         assertEquals(0, torneo.getInscripciones().size(), "El torneo no debe tener inscripciones.");
     }
 
-    // ----------------------- iniciar y registrar ganador -----------------------
 
     @Test
     void testIniciarTorneo() throws Exception
@@ -3036,7 +3033,6 @@ public class ClubSenecaTest
         assertEquals(1, restauradoTorneo.getRondaActual(), "La ronda restaurada no es la esperada.");
     }
 
-    // ----------------------- esElegiblePreferencial -----------------------
 
     @Test
     void testEsElegiblePreferencialJugadorDeElite() throws Exception

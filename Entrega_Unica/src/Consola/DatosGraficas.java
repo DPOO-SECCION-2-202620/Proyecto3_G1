@@ -35,8 +35,6 @@ import Usuarios.Empleado;
 import Usuarios.Entrenador;
 import Usuarios.Socio;
 
-// Datos de ejemplo para las gráficas (mock-up). Vuelve a crear los datos de DatosIniciales y agrega
-// partidos con estadísticas, semanas de partidos de práctica e inscripciones en los torneos internos.
 public class DatosGraficas {
 
 	private static final Random AZAR = new Random(2026);
@@ -114,7 +112,7 @@ public class DatosGraficas {
 		}
 
 		for (Torneo torneo : club.getTorneos()) {
-			if (torneo.getNombre().startsWith("Copa Tenis")) {
+			if (torneo.getNombre().equals("Copa Tenis Intermedio")) {
 				club.inscribirEnTorneo(torneo, new InscripcionTorneoIndividual(club.buscarSocio("ana"), null));
 				club.inscribirEnTorneo(torneo, new InscripcionTorneoIndividual(tenistas.get(0), null));
 			} else if (torneo.getNombre().startsWith("Mini-campeonato")) {

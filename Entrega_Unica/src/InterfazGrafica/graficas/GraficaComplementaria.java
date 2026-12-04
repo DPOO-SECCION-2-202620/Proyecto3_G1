@@ -15,7 +15,6 @@ import NucleoSistema.ClubSeneca;
 import NucleoSistema.GeneradorReportes;
 import TorneosInternos.Torneo;
 
-// Gráfica complementaria: qué tan llenos están los torneos internos (cupos normales, preferenciales y libres).
 public class GraficaComplementaria extends GraficaBase {
 
 	public GraficaComplementaria(ClubSeneca club) {

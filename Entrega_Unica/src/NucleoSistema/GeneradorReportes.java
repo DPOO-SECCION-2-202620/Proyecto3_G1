@@ -307,8 +307,6 @@ public class GeneradorReportes {
 		return false;
 	}
 
-	// Los partidos internos salen del historial y los externos de cada competencia, porque al cargar el JSON
-	// la competencia y el historial guardan copias distintas del mismo partido externo.
 	private List<Partido> partidosDelTipo(List<Partido> partidos, List<Competencia> competencias,
 			TipoCompetencia tipo) {
 		List<Partido> resultado = new ArrayList<>();

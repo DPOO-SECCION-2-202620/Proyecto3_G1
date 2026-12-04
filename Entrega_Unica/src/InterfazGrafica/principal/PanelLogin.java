@@ -18,7 +18,6 @@ import javax.swing.JTextField;
 import NucleoSistema.ClubSeneca;
 import Usuarios.Usuario;
 
-// Inicio de sesión único: igual que la consola, permite tres intentos fallidos.
 @SuppressWarnings("serial")
 public class PanelLogin extends PanelBase implements ActionListener {
 

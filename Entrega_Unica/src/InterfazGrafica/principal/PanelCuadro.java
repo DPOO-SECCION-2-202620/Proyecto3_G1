@@ -19,7 +19,6 @@ import javax.swing.JPanel;
 import TorneosInternos.Encuentro;
 import TorneosInternos.Torneo;
 
-// Dibuja el cuadro del torneo (una columna por ronda) y deja seleccionar un encuentro con un clic.
 @SuppressWarnings("serial")
 public class PanelCuadro extends JPanel {
 

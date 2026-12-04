@@ -13,7 +13,6 @@ import javax.swing.JLabel;
 import javax.swing.JPanel;
 import javax.swing.SwingConstants;
 
-// Calendario pequeño para elegir una fecha con clics en lugar de escribirla.
 @SuppressWarnings("serial")
 public class SelectorFecha extends JPanel implements ActionListener {
 

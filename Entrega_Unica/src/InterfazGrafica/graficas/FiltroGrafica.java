@@ -8,7 +8,6 @@ import NucleoSistema.TipoCompetencia;
 import TorneosInternos.EstadoTorneo;
 import Usuarios.Socio;
 
-// Guarda los filtros elegidos en el panel de gráficas para pasarlos a cada gráfica.
 public class FiltroGrafica {
 
 	private Equipo equipo;

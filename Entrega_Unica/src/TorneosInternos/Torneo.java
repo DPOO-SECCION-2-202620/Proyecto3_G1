@@ -285,11 +285,6 @@ public abstract class Torneo {
 	    return 0; 
 	}
 
-	/**
-	 * HU-TINT-10 CA-3. Solo tiene sentido con el torneo FINALIZADO.
-	 * TODO: lista con el campeón primero, luego el subcampeón, y después los demás ordenados de la ronda de
-	 * eliminación más alta a la más baja (los que perdieron en semifinal antes que los de cuartos, etc.).
-	 */
 	public List<InscripcionTorneo> getPosiciones() {
 		List<InscripcionTorneo> posiciones = new ArrayList<>();
 	    Encuentro laFinal = getEncuentrosDeRonda(rondaActual).get(0);

@@ -25,7 +25,6 @@ import DeportesIndividuales.NivelJugador;
 import NucleoSistema.ClubSeneca;
 import Usuarios.ParticipanteExterno;
 
-// Un estudiante o una persona externa crea su propia cuenta para jugar torneos individuales.
 @SuppressWarnings("serial")
 public class PanelRegistro extends PanelBase implements ActionListener {
 

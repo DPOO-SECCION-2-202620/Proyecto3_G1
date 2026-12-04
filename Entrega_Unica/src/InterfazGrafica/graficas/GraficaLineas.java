@@ -17,7 +17,6 @@ import org.jfree.data.general.Dataset;
 import InterfazGrafica.principal.Tema;
 import NucleoSistema.ClubSeneca;
 
-// Asistencia de los jugadores de un equipo a los entrenamientos en las semanas que terminan en la fecha elegida.
 public class GraficaLineas extends GraficaBase {
 
 	private static final DateTimeFormatter FORMATO_SEMANA = DateTimeFormatter.ofPattern("dd/MM");

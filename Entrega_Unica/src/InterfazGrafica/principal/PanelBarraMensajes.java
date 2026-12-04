@@ -13,7 +13,6 @@ import javax.swing.Icon;
 import javax.swing.JLabel;
 import javax.swing.JPanel;
 
-// Barra inferior azul: un punto verde o rojo con el último mensaje y el teléfono del club a la derecha.
 @SuppressWarnings("serial")
 public class PanelBarraMensajes extends JPanel {
 

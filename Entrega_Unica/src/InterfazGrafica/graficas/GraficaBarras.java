@@ -15,7 +15,6 @@ import NucleoSistema.ClubSeneca;
 import Tienda_Cafeteria_Inventario.Rubro;
 import Usuarios.Socio;
 
-// Barras con dos modos: una estadística por jugador de un equipo, o los ingresos sin impuestos por rubro en 5 días.
 public class GraficaBarras extends GraficaBase {
 
 	public static final int DIAS_INGRESOS = 5;

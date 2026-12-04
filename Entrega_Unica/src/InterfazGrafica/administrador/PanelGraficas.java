@@ -37,7 +37,6 @@ import NucleoSistema.TipoCompetencia;
 import TorneosInternos.EstadoTorneo;
 import Usuarios.Socio;
 
-// Una pestaña por gráfica y un solo grupo de filtros que se aplica a todas.
 @SuppressWarnings("serial")
 public class PanelGraficas extends PanelBase implements ActionListener {
 

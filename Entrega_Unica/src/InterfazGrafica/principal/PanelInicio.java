@@ -22,7 +22,6 @@ import javax.swing.JScrollPane;
 
 import Usuarios.Usuario;
 
-// Pantalla de inicio: saludo en amarillo y una tarjeta por cada opción del rol.
 @SuppressWarnings("serial")
 public class PanelInicio extends JPanel {
 

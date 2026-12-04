@@ -13,11 +13,9 @@ import javax.swing.BorderFactory;
 import javax.swing.JButton;
 import javax.swing.JLabel;
 import javax.swing.JPanel;
-import javax.swing.SwingConstants;
 
 import Usuarios.Usuario;
 
-// Encabezado azul: botón de inicio y título de la pantalla, la marca del club al centro y el usuario a la derecha.
 @SuppressWarnings("serial")
 public class PanelEncabezado extends JPanel implements ActionListener {
 
@@ -32,7 +30,7 @@ public class PanelEncabezado extends JPanel implements ActionListener {
 	private final JButton btnCerrarSesion;
 
 	public PanelEncabezado(VentanaPrincipal ventana, String rol) {
-		super(new GridBagLayout());
+		super(new GridLayout(1, 3));
 		this.ventana = ventana;
 		Tema.propio(this);
 		setBackground(Tema.AZUL);
@@ -54,15 +52,19 @@ public class PanelEncabezado extends JPanel implements ActionListener {
 		izquierda.add(btnInicio);
 		izquierda.add(lblTitulo);
 
-		JLabel lblMarca = new JLabel(Tema.MARCA, SwingConstants.CENTER);
+		JLabel lblMarca = new JLabel(Tema.MARCA);
 		lblMarca.setForeground(java.awt.Color.WHITE);
 		lblMarca.setFont(Tema.fuenteMarca(Tema.TAMANO_MARCA));
-		JLabel lblSubtitulo = new JLabel(Tema.SUBTITULO_MARCA, SwingConstants.CENTER);
+		JLabel lblSubtitulo = new JLabel(Tema.SUBTITULO_MARCA);
 		lblSubtitulo.setForeground(Tema.AMARILLO);
-		lblSubtitulo.setFont(Tema.fuente(Font.BOLD, 11f));
-		JPanel marca = transparente(new GridLayout(2, 1));
-		marca.add(lblMarca);
-		marca.add(lblSubtitulo);
+		lblSubtitulo.setFont(Tema.fuente(Font.BOLD, Tema.TAMANO_SUBTITULO_MARCA));
+		JPanel marca = transparente(new GridBagLayout());
+		GridBagConstraints posicion = new GridBagConstraints();
+		posicion.anchor = GridBagConstraints.CENTER;
+		posicion.insets = new java.awt.Insets(0, 0, 0, Tema.SEPARACION_MARCA);
+		marca.add(lblSubtitulo, posicion);
+		posicion.insets = new java.awt.Insets(0, 0, 0, 0);
+		marca.add(lblMarca, posicion);
 
 		lblNombre = new JLabel();
 		lblNombre.setForeground(java.awt.Color.WHITE);
@@ -83,18 +85,18 @@ public class PanelEncabezado extends JPanel implements ActionListener {
 		derecha.add(datos);
 		derecha.add(btnCerrarSesion);
 
-		GridBagConstraints c = new GridBagConstraints();
-		c.gridy = 0;
-		c.fill = GridBagConstraints.HORIZONTAL;
-		c.weightx = 1;
-		c.gridx = 0;
-		add(izquierda, c);
-		c.weightx = 0;
-		c.gridx = 1;
-		add(marca, c);
-		c.weightx = 1;
-		c.gridx = 2;
-		add(derecha, c);
+		add(centrarVertical(izquierda, GridBagConstraints.WEST));
+		add(marca);
+		add(centrarVertical(derecha, GridBagConstraints.EAST));
+	}
+
+	private static JPanel centrarVertical(JPanel contenido, int lado) {
+		JPanel envoltura = transparente(new GridBagLayout());
+		GridBagConstraints posicion = new GridBagConstraints();
+		posicion.weightx = 1;
+		posicion.anchor = lado;
+		envoltura.add(contenido, posicion);
+		return envoltura;
 	}
 
 	private static JPanel transparente(java.awt.LayoutManager layout) {

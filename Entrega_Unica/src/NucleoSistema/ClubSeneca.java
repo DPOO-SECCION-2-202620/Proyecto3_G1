@@ -785,7 +785,6 @@ public class ClubSeneca {
 		return new ArrayList<>(torneos);
 	}
 
-	/** HU-TINT-10 CA-1: torneos en el estado indicado (si estado es null, todos). */
 	public List<Torneo> getTorneos(EstadoTorneo estado) {
 		List<Torneo> resultado = new ArrayList<>();
 		for (Torneo torneo : torneos) {
@@ -841,18 +840,12 @@ public class ClubSeneca {
 		guardarDatos();
 	}
 
-	/** HU-TINT-07 CA-6 y CA-7: corrige el ganador de un encuentro mientras el siguiente no se haya jugado. */
 	public void corregirGanadorTorneo(Torneo torneo, Encuentro encuentro, InscripcionTorneo nuevoGanador)
 			throws ReglaNegocioException {
 		torneo.corregirGanador(encuentro, nuevoGanador);
 		guardarDatos();
 	}
 
-	/**
-	 * HU-TINT-02: registra a un estudiante de la universidad o a una persona externa para que pueda iniciar sesión
-	 * en la consola de jugadores e inscribirse en torneos individuales.
-	 * Debe indicar el nivel en al menos una disciplina individual del club.
-	 */
 	public ParticipanteExterno registrarParticipanteExterno(int edad, String nombre, String login, String password,
 			boolean estudiante, Map<DisciplinaIndividual, NivelJugador> niveles) throws ReglaNegocioException {
 		if (nombre == null || nombre.isBlank()) {
@@ -889,7 +882,6 @@ public class ClubSeneca {
 		return false;
 	}
 
-	/** Socio, empleado o participante externo con ese login (para elegir compañero de dobles). */
 	public JugadorTorneo buscarJugadorTorneo(String login) {
 		for (Usuario usuario : usuarios) {
 			if (usuario instanceof JugadorTorneo && usuario.getLogin().equals(login)) {
@@ -918,7 +910,6 @@ public class ClubSeneca {
 		}
 	}
 
-	/** Devuelve la instancia del deporte de conjunto (la crea y registra si aún no existe). */
 	public DeporteConjunto obtenerDeporte(String nombre) {
 		for (DeporteConjunto deporte : deportes) {
 			if (deporte.getNombre().equalsIgnoreCase(nombre)) {

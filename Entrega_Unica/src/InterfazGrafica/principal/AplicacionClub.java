@@ -11,7 +11,6 @@ public class AplicacionClub {
 		try {
 			UIManager.setLookAndFeel(UIManager.getCrossPlatformLookAndFeelClassName());
 		} catch (Exception excepcion) {
-			// Si no se puede cambiar el aspecto se usa el que trae Java por defecto
 		}
 		Tema.instalar();
 		ClubSeneca club = new ClubSeneca("Club Seneca");
