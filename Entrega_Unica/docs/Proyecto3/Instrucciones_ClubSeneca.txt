@@ -1,0 +1,71 @@
+INSTRUCCIONES - CLUB SENECA (PROYECTO 3)
+
+Iniciar la aplicación
+
+1. Ejecutar la clase DatosGraficas (paquete Consola) como Java Application. Crea los datos de prueba en datos/club.json: primero ejecuta DatosIniciales y después agrega los partidos, prácticas, entrenamientos, ventas y mensualidades que usan las gráficas. Solo hace falta la primera vez; si se vuelve a ejecutar, borra lo que haya y empieza de cero.
+
+2. Ejecutar la clase AplicacionClub (paquete InterfazGrafica.principal) como Java Application. Se abre la ventana de inicio de sesión.
+
+3. Iniciar sesión con alguno de los usuarios de prueba (3 intentos). El sistema abre la ventana que corresponde al rol del usuario. En la pantalla de inicio se elige la opción haciendo clic en su tarjeta; el botón de la casita vuelve al inicio y "Cerrar sesión" guarda y vuelve al login. Cerrar la ventana también guarda.
+
+4. Desde el login, "Regístrese aquí" permite que un estudiante o una persona externa cree su propia cuenta de jugador externo.
+
+Las gráficas usan la librería JFreeChart 1.5.5, que está en la carpeta lib y ya viene configurada en el proyecto de Eclipse. Las consolas del Proyecto 2 (paquete Consola) se mantienen y siguen funcionando.
+
+Usuarios de prueba
+
+Estos son los que crean DatosIniciales y DatosGraficas:
+
+  Administrador
+    admin / admin123
+
+  Entrenadores (ventana de empleado)
+    luis / clave-luis
+    carla / clave-carla
+    pablo / clave-pablo
+
+  Fisioterapeutas (ventana de empleado)
+    marta / clave-marta
+    diego / clave-diego
+
+  Socios (ventana de socio)
+    jugador01 hasta jugador09, con contraseña clave1 hasta clave9
+    (jugador01 / clave1, jugador02 / clave2, y así)
+    ana / clave-ana
+    nino / clave-nino  (es menor de edad, sirve para probar las categorías)
+
+  Jugador externo (ventana de socio)
+    valentina / clave-valentina  (estudiante de la universidad)
+
+  Socio dado de baja
+    retirado / clave-retirado  (no puede iniciar sesión, sirve para probar la baja)
+
+Qué hace cada ventana
+
+   Socio: inscribirse en equipos y torneos individuales (sencillos o dobles), retirarse, consultar torneos, ver bonos y comprar con bono. Los jugadores externos solo pueden manejar torneos y ver sus bonos.
+
+   Empleado: igual que el socio, sin inscripción en equipos. Los entrenadores además verifican el mínimo de jugadores de un equipo e inscriben o retiran equipos de torneos de conjunto.
+
+   Administrador: revisar solicitudes de cambio de turno, registrar estudiantes y personas externas, crear, iniciar y consultar torneos, registrar o corregir ganadores en el cuadro del torneo y ver las gráficas del club.
+
+Gráficas (ventana de administrador, opción "Gráficas del club")
+
+   Cada gráfica está en una pestaña. Los filtros de la izquierda se aplican a todas con el botón "Aplicar filtros".
+
+   Victorias, derrotas y empates (pastel): de un equipo (filtrando por tipo de competencia: internos, ASCUN o Torneo Cerros) o de un jugador en una disciplina individual.
+
+   Barras: una estadística (por ejemplo goles o puntos) entre los jugadores de un equipo, o los ingresos sin impuestos de tienda, cafetería y mensualidades en 5 días a partir de la fecha elegida.
+
+   Asistencia a entrenamientos (líneas): asistencias de los jugadores de un equipo por semana, durante el número de semanas elegido.
+
+   Ocupación de torneos (complementaria): cupos normales, preferenciales y libres de cada torneo interno, filtrando por estado del torneo.
+
+Torneos de prueba
+
+   Tenis Dobles Intermedio: abierto, de dobles; ana se puede inscribir con jugador04.
+   Copa Padel Dobles y Copa Tenis de Mesa: abiertos y vacíos.
+   Relampago Tenis (4 inscritos): se puede iniciar.
+   Relampago Tenis (3 inscritos): no se puede iniciar.
+   Copa Tenis Otoño: en curso, para registrar y corregir ganadores.
+   Copa Tenis Invierno y Copa Tenis Competitiva: finalizados, con premios entregados (ana tiene un bono del 25 %).
+   Mini-campeonato Futbol Mayores y Liga Baloncesto Mayores: torneos de conjunto abiertos.
